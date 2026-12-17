@@ -1,0 +1,43 @@
+{
+  "n": 200,
+  "n_crowded": 64,
+  "llm": "gemini-3.5-flash-lite",
+  "results": [
+    {
+      "model": "Gemini zero-shot (gemini-3.5-flash-lite)",
+      "macro_f1": 0.5296,
+      "ci": [
+        0.46,
+        0.599
+      ],
+      "pred_crowded_pct": 65.0
+    },
+    {
+      "model": "B. Gradient boosting (HGB)",
+      "macro_f1": 0.6484,
+      "ci": [
+        0.578,
+        0.713
+      ],
+      "pred_crowded_pct": 40.5
+    },
+    {
+      "model": "DistilBERT (fine-tuned)",
+      "macro_f1": 0.6612,
+      "ci": [
+        0.592,
+        0.73
+      ],
+      "pred_crowded_pct": 41.5
+    },
+    {
+      "model": "Ensemble: 0.65 HGB + 0.35 DistilBERT",
+      "macro_f1": 0.6809,
+      "ci": [
+        0.611,
+        0.744
+      ],
+      "pred_crowded_pct": 40.5
+    }
+  ]
+}

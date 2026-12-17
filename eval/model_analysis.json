@@ -1,0 +1,240 @@
+{
+  "n_test": 2321,
+  "threshold": 0.49,
+  "models": [
+    {
+      "model": "A. TF-IDF + logistic regression",
+      "macro_f1": 0.7276,
+      "ci": [
+        0.709,
+        0.747
+      ]
+    },
+    {
+      "model": "B. Gradient boosting (HGB)",
+      "macro_f1": 0.7413,
+      "ci": [
+        0.723,
+        0.76
+      ]
+    },
+    {
+      "model": "DistilBERT",
+      "macro_f1": 0.7199,
+      "ci": [
+        0.702,
+        0.739
+      ]
+    },
+    {
+      "model": "DeBERTa-v3-base",
+      "macro_f1": 0.6908,
+      "ci": [
+        0.672,
+        0.71
+      ]
+    },
+    {
+      "model": "Ensemble: 0.65 HGB + 0.35 DistilBERT",
+      "macro_f1": 0.7487,
+      "ci": [
+        0.73,
+        0.766
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "a": "Ensemble: 0.65 HGB + 0.35 DistilBERT",
+      "b": "B. Gradient boosting (HGB)",
+      "mean_diff": 0.0075,
+      "ci": [
+        -0.0027,
+        0.0185
+      ],
+      "p_no_gain": 0.086
+    },
+    {
+      "a": "Ensemble: 0.65 HGB + 0.35 DistilBERT",
+      "b": "A. TF-IDF + logistic regression",
+      "mean_diff": 0.0211,
+      "ci": [
+        0.0059,
+        0.0361
+      ],
+      "p_no_gain": 0.003
+    },
+    {
+      "a": "Ensemble: 0.65 HGB + 0.35 DistilBERT",
+      "b": "DistilBERT",
+      "mean_diff": 0.0287,
+      "ci": [
+        0.0144,
+        0.0431
+      ],
+      "p_no_gain": 0.0
+    }
+  ],
+  "subgroups": [
+    {
+      "group": "Work type",
+      "value": "Contract",
+      "n": 449,
+      "crowded_pct": 49.0,
+      "error_pct": 30.5,
+      "macro_f1": 0.686
+    },
+    {
+      "group": "Work type",
+      "value": "Full-time",
+      "n": 1725,
+      "crowded_pct": 28.0,
+      "error_pct": 21.1,
+      "macro_f1": 0.748
+    },
+    {
+      "group": "Work type",
+      "value": "Part-time",
+      "n": 86,
+      "crowded_pct": 27.9,
+      "error_pct": 17.4,
+      "macro_f1": 0.795
+    },
+    {
+      "group": "Experience level",
+      "value": "Associate",
+      "n": 270,
+      "crowded_pct": 37.0,
+      "error_pct": 28.1,
+      "macro_f1": 0.703
+    },
+    {
+      "group": "Experience level",
+      "value": "Director",
+      "n": 88,
+      "crowded_pct": 34.1,
+      "error_pct": 25.0,
+      "macro_f1": 0.739
+    },
+    {
+      "group": "Experience level",
+      "value": "Entry level",
+      "n": 366,
+      "crowded_pct": 15.3,
+      "error_pct": 12.0,
+      "macro_f1": 0.778
+    },
+    {
+      "group": "Experience level",
+      "value": "Mid-Senior level",
+      "n": 812,
+      "crowded_pct": 35.3,
+      "error_pct": 23.5,
+      "macro_f1": 0.755
+    },
+    {
+      "group": "Remote allowed",
+      "value": "no",
+      "n": 1692,
+      "crowded_pct": 24.2,
+      "error_pct": 19.3,
+      "macro_f1": 0.737
+    },
+    {
+      "group": "Remote allowed",
+      "value": "yes",
+      "n": 629,
+      "crowded_pct": 53.4,
+      "error_pct": 33.1,
+      "macro_f1": 0.632
+    },
+    {
+      "group": "Salary stated",
+      "value": "no",
+      "n": 1491,
+      "crowded_pct": 30.9,
+      "error_pct": 22.9,
+      "macro_f1": 0.747
+    },
+    {
+      "group": "Salary stated",
+      "value": "yes",
+      "n": 830,
+      "crowded_pct": 34.3,
+      "error_pct": 23.3,
+      "macro_f1": 0.752
+    },
+    {
+      "group": "Application type",
+      "value": "ComplexOnsiteApply",
+      "n": 1151,
+      "crowded_pct": 42.9,
+      "error_pct": 29.6,
+      "macro_f1": 0.704
+    },
+    {
+      "group": "Application type",
+      "value": "OffsiteApply",
+      "n": 963,
+      "crowded_pct": 19.7,
+      "error_pct": 14.7,
+      "macro_f1": 0.758
+    },
+    {
+      "group": "Application type",
+      "value": "SimpleOnsiteApply",
+      "n": 207,
+      "crowded_pct": 30.0,
+      "error_pct": 25.1,
+      "macro_f1": 0.717
+    },
+    {
+      "group": "Description length",
+      "value": "shortest 25%",
+      "n": 581,
+      "crowded_pct": 40.4,
+      "error_pct": 26.2,
+      "macro_f1": 0.738
+    },
+    {
+      "group": "Description length",
+      "value": "short",
+      "n": 580,
+      "crowded_pct": 35.2,
+      "error_pct": 26.7,
+      "macro_f1": 0.716
+    },
+    {
+      "group": "Description length",
+      "value": "long",
+      "n": 580,
+      "crowded_pct": 28.6,
+      "error_pct": 20.9,
+      "macro_f1": 0.76
+    },
+    {
+      "group": "Description length",
+      "value": "longest 25%",
+      "n": 580,
+      "crowded_pct": 24.3,
+      "error_pct": 18.4,
+      "macro_f1": 0.757
+    }
+  ],
+  "confusion": {
+    "rows_actual_cols_predicted": [
+      "less crowded",
+      "crowded"
+    ],
+    "matrix": [
+      [
+        1227,
+        348
+      ],
+      [
+        187,
+        559
+      ]
+    ]
+  }
+}

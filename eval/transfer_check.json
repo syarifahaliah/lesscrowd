@@ -1,0 +1,139 @@
+{
+  "linkedin_n": 2321,
+  "jobstreet_pool_n": 591,
+  "levels": {
+    "Medium": 341,
+    "High": 142,
+    "Low": 108
+  },
+  "shared": [
+    {
+      "feature": "Remote",
+      "value": "not remote",
+      "linkedin_crowded_pct": 24.2,
+      "linkedin_n": 1692,
+      "jobstreet_mean_p": 0.507,
+      "jobstreet_n": 577
+    },
+    {
+      "feature": "Remote",
+      "value": "remote",
+      "linkedin_crowded_pct": 53.4,
+      "linkedin_n": 629,
+      "jobstreet_mean_p": 0.798,
+      "jobstreet_n": 14
+    },
+    {
+      "feature": "Salary",
+      "value": "no salary",
+      "linkedin_crowded_pct": 30.9,
+      "linkedin_n": 1491,
+      "jobstreet_mean_p": 0.481,
+      "jobstreet_n": 462
+    },
+    {
+      "feature": "Salary",
+      "value": "salary stated",
+      "linkedin_crowded_pct": 34.3,
+      "linkedin_n": 830,
+      "jobstreet_mean_p": 0.629,
+      "jobstreet_n": 129
+    },
+    {
+      "feature": "Work type",
+      "value": "Contract",
+      "linkedin_crowded_pct": 49.0,
+      "linkedin_n": 449,
+      "jobstreet_mean_p": 0.632,
+      "jobstreet_n": 75
+    },
+    {
+      "feature": "Work type",
+      "value": "Full-time",
+      "linkedin_crowded_pct": 28.0,
+      "linkedin_n": 1725,
+      "jobstreet_mean_p": 0.496,
+      "jobstreet_n": 504
+    }
+  ],
+  "malaysia_only": [
+    {
+      "feature": "Location",
+      "value": "Kuala Lumpur",
+      "n": 282,
+      "mean_p": 0.521,
+      "high_pct": 26.2,
+      "low_pct": 16.0
+    },
+    {
+      "feature": "Location",
+      "value": "elsewhere",
+      "n": 309,
+      "mean_p": 0.507,
+      "high_pct": 22.0,
+      "low_pct": 20.4
+    },
+    {
+      "feature": "Hybrid",
+      "value": "hybrid",
+      "n": 38,
+      "mean_p": 0.51,
+      "high_pct": 28.9,
+      "low_pct": 21.1
+    },
+    {
+      "feature": "Hybrid",
+      "value": "not hybrid",
+      "n": 553,
+      "mean_p": 0.514,
+      "high_pct": 23.7,
+      "low_pct": 18.1
+    },
+    {
+      "feature": "Salary band (RM/month)",
+      "value": "lowest third",
+      "n": 44,
+      "mean_p": 0.627,
+      "high_pct": 45.5,
+      "low_pct": 0.0,
+      "salary_range": [
+        600.0,
+        4500.0
+      ]
+    },
+    {
+      "feature": "Salary band (RM/month)",
+      "value": "middle third",
+      "n": 43,
+      "mean_p": 0.611,
+      "high_pct": 46.5,
+      "low_pct": 4.7,
+      "salary_range": [
+        4600.0,
+        6500.0
+      ]
+    },
+    {
+      "feature": "Salary band (RM/month)",
+      "value": "highest third",
+      "n": 42,
+      "mean_p": 0.65,
+      "high_pct": 52.4,
+      "low_pct": 4.8,
+      "salary_range": [
+        6700.0,
+        35000.0
+      ]
+    }
+  ],
+  "direction_agreement": [
+    {
+      "feature": "Remote",
+      "same_direction": true
+    },
+    {
+      "feature": "Salary",
+      "same_direction": true
+    }
+  ]
+}

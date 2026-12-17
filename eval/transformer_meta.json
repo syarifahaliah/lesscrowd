@@ -1,0 +1,32 @@
+{
+  "type": "transformer_fusion",
+  "backbone": "distilbert",
+  "backbone_dir": "distilbert",
+  "max_len": 512,
+  "badge_low_below": 0.27499999999999997,
+  "badge_high_above": 0.6750000000000002,
+  "test_binary_macro_f1": 0.7225190929755154,
+  "test_level3_macro_f1": 0.4908987606976137,
+  "all_models": {
+    "distilbert": {
+      "transformer_only": 0.7199095449966421,
+      "fused": 0.7225190929755154,
+      "minutes": 7.44,
+      "transformer_layers": 6,
+      "hidden_size": 768,
+      "attention_heads": 12,
+      "params_millions": 67,
+      "max_len": 512
+    },
+    "deberta-v3": {
+      "transformer_only": 0.6908114201034178,
+      "fused": 0.7077807621285882,
+      "minutes": 29.11,
+      "transformer_layers": 12,
+      "hidden_size": 768,
+      "attention_heads": 12,
+      "params_millions": 184,
+      "max_len": 512
+    }
+  }
+}

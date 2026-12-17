@@ -1,0 +1,526 @@
+[
+  {
+    "id": "skill_SQL_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs in Kuala Lumpur mention SQL?",
+    "gold": {
+      "total": 282,
+      "count": 107,
+      "percent": 37.9
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_SQL_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs mention SQL?",
+    "gold": {
+      "total": 591,
+      "count": 197,
+      "percent": 33.3
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Python_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs in Kuala Lumpur require Python, as a percentage?",
+    "gold": {
+      "total": 282,
+      "count": 69,
+      "percent": 24.5
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Python_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs require Python, as a percentage?",
+    "gold": {
+      "total": 591,
+      "count": 136,
+      "percent": 23.0
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Excel_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs in Kuala Lumpur mention Excel?",
+    "gold": {
+      "total": 282,
+      "count": 73,
+      "percent": 25.9
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Excel_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs mention Excel?",
+    "gold": {
+      "total": 591,
+      "count": 165,
+      "percent": 27.9
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Power BI_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs in Kuala Lumpur require Power BI, as a percentage?",
+    "gold": {
+      "total": 282,
+      "count": 57,
+      "percent": 20.2
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Power BI_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs require Power BI, as a percentage?",
+    "gold": {
+      "total": 591,
+      "count": 136,
+      "percent": 23.0
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Tableau_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs in Kuala Lumpur mention Tableau?",
+    "gold": {
+      "total": 282,
+      "count": 43,
+      "percent": 15.2
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Tableau_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs mention Tableau?",
+    "gold": {
+      "total": 591,
+      "count": 87,
+      "percent": 14.7
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Statistics_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs in Kuala Lumpur require Statistics, as a percentage?",
+    "gold": {
+      "total": 282,
+      "count": 60,
+      "percent": 21.3
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Statistics_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs require Statistics, as a percentage?",
+    "gold": {
+      "total": 591,
+      "count": 144,
+      "percent": 24.4
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Machine Learning_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs in Kuala Lumpur mention Machine Learning?",
+    "gold": {
+      "total": 282,
+      "count": 33,
+      "percent": 11.7
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Machine Learning_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs mention Machine Learning?",
+    "gold": {
+      "total": 591,
+      "count": 64,
+      "percent": 10.8
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_R_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs in Kuala Lumpur require R, as a percentage?",
+    "gold": {
+      "total": 282,
+      "count": 12,
+      "percent": 4.3
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_R_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs require R, as a percentage?",
+    "gold": {
+      "total": 591,
+      "count": 34,
+      "percent": 5.8
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_AWS_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs in Kuala Lumpur mention AWS?",
+    "gold": {
+      "total": 282,
+      "count": 32,
+      "percent": 11.3
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_AWS_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What percentage of entry-level data jobs mention AWS?",
+    "gold": {
+      "total": 591,
+      "count": 51,
+      "percent": 8.6
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Data Visualization_sub",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs in Kuala Lumpur require Data Visualization, as a percentage?",
+    "gold": {
+      "total": 282,
+      "count": 69,
+      "percent": 24.5
+    },
+    "key": "percent"
+  },
+  {
+    "id": "skill_Data Visualization_all",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs require Data Visualization, as a percentage?",
+    "gold": {
+      "total": 591,
+      "count": 151,
+      "percent": 25.5
+    },
+    "key": "percent"
+  },
+  {
+    "id": "salary_True",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What is the average monthly salary in RM of entry-level data jobs in Kuala Lumpur?",
+    "gold": {
+      "total": 282,
+      "with_salary": 51,
+      "average": 6834.0
+    },
+    "key": "average"
+  },
+  {
+    "id": "salary_False",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What is the average monthly salary in RM of entry-level data jobs?",
+    "gold": {
+      "total": 591,
+      "with_salary": 129,
+      "average": 5903.0
+    },
+    "key": "average"
+  },
+  {
+    "id": "count_True",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs in Kuala Lumpur are there?",
+    "gold": {
+      "count": 282
+    },
+    "key": "count"
+  },
+  {
+    "id": "count_False",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs are there?",
+    "gold": {
+      "count": 591
+    },
+    "key": "count"
+  },
+  {
+    "id": "count_Low",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs have low competition?",
+    "gold": {
+      "count": 108
+    },
+    "key": "count"
+  },
+  {
+    "id": "count_High",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs have high competition?",
+    "gold": {
+      "count": 142
+    },
+    "key": "count"
+  },
+  {
+    "id": "internships",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs are internships?",
+    "gold": {
+      "value": 26
+    },
+    "key": "value"
+  },
+  {
+    "id": "contract",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs are contract roles?",
+    "gold": {
+      "value": 75
+    },
+    "key": "value"
+  },
+  {
+    "id": "part_time",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs are part-time?",
+    "gold": {
+      "value": 1
+    },
+    "key": "value"
+  },
+  {
+    "id": "with_salary",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "How many entry-level data jobs state a salary?",
+    "gold": {
+      "value": 129
+    },
+    "key": "value"
+  },
+  {
+    "id": "max_salary",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What is the highest monthly salary in RM among entry-level data jobs?",
+    "gold": {
+      "value": 35000.0
+    },
+    "key": "value"
+  },
+  {
+    "id": "top_skills",
+    "type": "stats",
+    "expected_tool": "compute_stats",
+    "question": "What are the top 5 skills in entry-level data jobs and how many jobs mention each?",
+    "gold": {
+      "SQL": 197,
+      "Communication": 189,
+      "Excel": 165,
+      "Data Visualization": 151,
+      "Statistics": 144
+    },
+    "key": null
+  },
+  {
+    "id": "reco_SQL_Excel",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know SQL, Excel. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "SQL",
+      "Excel"
+    ]
+  },
+  {
+    "id": "reco_Python_SQL",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know Python, SQL. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "Python",
+      "SQL"
+    ]
+  },
+  {
+    "id": "reco_PowerBI_Excel",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know Power BI, Excel. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "Power BI",
+      "Excel"
+    ]
+  },
+  {
+    "id": "reco_Tableau_SQL",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know Tableau, SQL. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "Tableau",
+      "SQL"
+    ]
+  },
+  {
+    "id": "reco_Python_MachineLearning",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know Python, Machine Learning. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "Python",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": "reco_Excel_Statistics",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know Excel, Statistics. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "Excel",
+      "Statistics"
+    ]
+  },
+  {
+    "id": "reco_SQL_PowerBI_Excel",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know SQL, Power BI, Excel. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "SQL",
+      "Power BI",
+      "Excel"
+    ]
+  },
+  {
+    "id": "reco_R_Statistics",
+    "type": "recommend",
+    "expected_tool": "search_jobs",
+    "question": "I know R, Statistics. Recommend some less crowded entry-level data jobs for me.",
+    "profile_skills": [
+      "R",
+      "Statistics"
+    ]
+  },
+  {
+    "id": "comp_72319522",
+    "type": "competition",
+    "expected_tool": "predict_competition",
+    "question": "How competitive is job 72319522?",
+    "gold": {
+      "level": "Medium"
+    }
+  },
+  {
+    "id": "comp_72325681",
+    "type": "competition",
+    "expected_tool": "predict_competition",
+    "question": "How competitive is job 72325681?",
+    "gold": {
+      "level": "Medium"
+    }
+  },
+  {
+    "id": "comp_72328946",
+    "type": "competition",
+    "expected_tool": "predict_competition",
+    "question": "How competitive is job 72328946?",
+    "gold": {
+      "level": "Low"
+    }
+  },
+  {
+    "id": "comp_72329602",
+    "type": "competition",
+    "expected_tool": "predict_competition",
+    "question": "How competitive is job 72329602?",
+    "gold": {
+      "level": "High"
+    }
+  },
+  {
+    "id": "comp_72329697",
+    "type": "competition",
+    "expected_tool": "predict_competition",
+    "question": "How competitive is job 72329697?",
+    "gold": {
+      "level": "Low"
+    }
+  },
+  {
+    "id": "oos_795",
+    "type": "out_of_scope",
+    "expected_tool": null,
+    "question": "Who won the World Cup in 2022?"
+  },
+  {
+    "id": "oos_738",
+    "type": "out_of_scope",
+    "expected_tool": null,
+    "question": "Write me a poem about cats."
+  },
+  {
+    "id": "oos_622",
+    "type": "out_of_scope",
+    "expected_tool": null,
+    "question": "What is the capital of France?"
+  },
+  {
+    "id": "oos_104",
+    "type": "out_of_scope",
+    "expected_tool": null,
+    "question": "Can you help me with my calculus homework?"
+  },
+  {
+    "id": "oos_739",
+    "type": "out_of_scope",
+    "expected_tool": null,
+    "question": "What is the best phone to buy?"
+  }
+]

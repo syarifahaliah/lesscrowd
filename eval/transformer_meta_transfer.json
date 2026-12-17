@@ -1,0 +1,10 @@
+{
+  "type": "transformer",
+  "backbone": "distilbert",
+  "backbone_dir": "transfer_distilbert",
+  "max_len": 512,
+  "badge_low_below": 0.3999999999999999,
+  "badge_high_above": 0.6500000000000001,
+  "test_binary_macro_f1": 0.7067523600784171,
+  "test_level3_macro_f1": 0.4789314322067067
+}

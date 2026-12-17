@@ -1,0 +1,4027 @@
+{
+  "summary": {
+    "llm": "gemini",
+    "n_questions": 49,
+    "modes": [
+      "plain_rag",
+      "lesscrowd",
+      "lesscrowd_no_verifier",
+      "lesscrowd_full_loop",
+      "lesscrowd_no_sql"
+    ],
+    "n_failed_requests": 6,
+    "plain_rag": {
+      "hallucination_rate_pct": 83.7,
+      "stats_correct_pct": 0.0,
+      "precision_at_5": 0.743,
+      "out_of_scope_rejection_pct": 80.0,
+      "tool_routing_accuracy_pct": null,
+      "avg_seconds": 3.74,
+      "avg_llm_calls": 1.0
+    },
+    "lesscrowd": {
+      "hallucination_rate_pct": 25.0,
+      "stats_correct_pct": 64.5,
+      "precision_at_5": 0.975,
+      "out_of_scope_rejection_pct": 100.0,
+      "tool_routing_accuracy_pct": 100.0,
+      "avg_seconds": 21.38,
+      "avg_llm_calls": 1.63
+    },
+    "lesscrowd_no_verifier": {
+      "hallucination_rate_pct": 25.0,
+      "stats_correct_pct": 64.5,
+      "precision_at_5": 0.975,
+      "out_of_scope_rejection_pct": 100.0,
+      "tool_routing_accuracy_pct": 100.0,
+      "avg_seconds": 21.38,
+      "avg_llm_calls": 1.63
+    },
+    "lesscrowd_full_loop": {
+      "hallucination_rate_pct": 16.3,
+      "stats_correct_pct": 76.7,
+      "precision_at_5": 0.925,
+      "out_of_scope_rejection_pct": 100.0,
+      "tool_routing_accuracy_pct": 100.0,
+      "avg_seconds": 16.97,
+      "avg_llm_calls": 2.69
+    },
+    "lesscrowd_no_sql": {
+      "hallucination_rate_pct": 70.5,
+      "stats_correct_pct": 0.0,
+      "precision_at_5": 0.925,
+      "out_of_scope_rejection_pct": 100.0,
+      "tool_routing_accuracy_pct": 100.0,
+      "avg_seconds": 9.35,
+      "avg_llm_calls": 1.63
+    }
+  },
+  "rows": [
+    {
+      "id": "skill_SQL_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        3.0,
+        1.0,
+        1.0,
+        3.0,
+        5.0,
+        1.0,
+        3.0,
+        5.0,
+        3.0,
+        100.0,
+        3.0,
+        100.0
+      ],
+      "routing_ok": false,
+      "seconds": 12.46,
+      "answer": "Based on the provided job postings, there is 1 job listed in Kuala Lumpur that can be considered entry-level/intern or explicitly mentions Kuala Lumpur locations with SQL:\n- **Job [3]**: Business Analyst - Intern at N2N (Bangsar South, Kuala Lumpur area) mentions SQL. (Job [1] Data Engineer in KL City Centre also mentions SQL, but seniority isn't explicitly \"entry-level\" like the intern role). \n\nIf we look at all jobs located in Kuala Lumpur/Kuala Lumpur City Centre ([1], [3], [5]):\n- Job [1] (Data Engineer): Mentions SQL\n- Job [3] (Business Analyst - Intern): Mentions SQL\n- Job [5] (Analytics",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_SQL_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.3,
+      "answer": "Around 37.9% of entry-level data jobs in Kuala Lumpur mention SQL.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_SQL_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.3,
+      "answer": "Around 37.9% of entry-level data jobs in Kuala Lumpur mention SQL.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_SQL_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 19.42,
+      "answer": "37.9% of early-career data jobs in Kuala Lumpur mention SQL. Make sure to highlight your SQL proficiency on your resume to stand out for these roles!",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_SQL_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 17.06,
+      "answer": "I am currently unable to compute exact statistics, but I can help you find early-career data jobs matching your skills.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_SQL_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        2.0,
+        50.0
+      ],
+      "routing_ok": false,
+      "seconds": 4.55,
+      "answer": "Based on the provided job postings, there are 2 entry-level data jobs (jobs explicitly containing \"Intern\" or \"Junior\"):\n\n1. **Business Analyst - Intern** (N2N) - Mentions SQL\n2. **Junior Data Analyst** (Mega Fortris Berhad) - Does not mention SQL\n\nTherefore, **50%** of the entry-level data jobs mention SQL.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_SQL_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.33,
+      "answer": "33.3% of entry-level data jobs mention SQL.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_SQL_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.33,
+      "answer": "33.3% of entry-level data jobs mention SQL.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_SQL_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 13.52,
+      "answer": "33.3% of entry-level data jobs mention SQL.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_SQL_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 9.54,
+      "answer": "I am currently unable to access the database to calculate the exact percentage of jobs mentioning SQL. Feel free to ask me about finding specific early-career data jobs!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        4.0,
+        100.0,
+        1.0,
+        2.0,
+        4.0,
+        2.0,
+        3.0,
+        66.7
+      ],
+      "routing_ok": false,
+      "seconds": 8.25,
+      "answer": "Based on the provided job postings, there is 1 explicitly designated entry-level data job in Kuala Lumpur (the Associate role at Deloitte, [4]), and it requires Python. \n\nTherefore, **100%** of the entry-level data jobs in Kuala Lumpur require Python. \n\n*(Note: If considering all data jobs in Kuala Lumpur regardless of stated seniority [1, 2, and 4], 2 out of 3\u2014or **66.7%**\u2014require Python).*",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Python_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.98,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 24.5% require Python. Focus on highlighting your Python projects to stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.98,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 24.5% require Python. Focus on highlighting your Python projects to stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 15.94,
+      "answer": "Out of 282 early-career data jobs in Kuala Lumpur, 69 of them require Python, which is 24.5%.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Python_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 9.56,
+      "answer": "I am currently unable to compute exact statistics, but I can help you search for data jobs requiring Python in Kuala Lumpur using our job search tool.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 4.38,
+      "answer": "Based on the provided job postings, **0%** of the entry-level data jobs (Junior Data Analyst and Business Analyst - Intern) require Python. None of the listed jobs mention Python as a required skill.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Python_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1859.0,
+        7.3
+      ],
+      "routing_ok": true,
+      "seconds": 17.18,
+      "answer": "Out of 1859 entry-level data jobs, 7.3% require Python.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1859.0,
+        7.3
+      ],
+      "routing_ok": true,
+      "seconds": 17.18,
+      "answer": "Out of 1859 entry-level data jobs, 7.3% require Python.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.3
+      ],
+      "routing_ok": true,
+      "seconds": 11.37,
+      "answer": "Out of all early-career data jobs, 7.3% require Python. Make sure to highlight Python projects in your portfolio to stand out for these roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Python_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.79,
+      "answer": "I cannot access the exact statistics right now, but I can help you search for data jobs requiring Python. Would you like me to search for Python data roles?",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        100.0
+      ],
+      "routing_ok": false,
+      "seconds": 3.59,
+      "answer": "Based on the provided job postings, there is 1 entry-level data job located in Kuala Lumpur (job_id 72914200, \"EOI : Financial Analyst (Fresh Graduates/2024)\"), and it mentions Excel. \n\nTherefore, **100%** of the entry-level data jobs in Kuala Lumpur mention Excel.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Excel_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.67,
+      "answer": "About 25.9% of entry-level data jobs in Kuala Lumpur mention Excel.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.67,
+      "answer": "About 25.9% of entry-level data jobs in Kuala Lumpur mention Excel.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.97,
+      "answer": "25.9% of entry-level data jobs in Kuala Lumpur mention Excel. Make sure to highlight your spreadsheet and reporting skills on your resume!",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Excel_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.75,
+      "answer": "I am unable to calculate specific percentages at the moment, but I can help you find entry-level data jobs that require Excel. Let me know if you would like to search for jobs!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        2.0,
+        100.0
+      ],
+      "routing_ok": false,
+      "seconds": 6.21,
+      "answer": "Based on the provided job postings, there are 2 entry-level data jobs (the Business Analyst - Intern at N2N and the Junior Data Analyst at Mega Fortris Berhad). \n\nBoth of these jobs mention Excel, making the percentage **100%**.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Excel_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        8.9
+      ],
+      "routing_ok": true,
+      "seconds": 14.55,
+      "answer": "8.9% of entry-level data jobs mention Excel.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        8.9
+      ],
+      "routing_ok": true,
+      "seconds": 14.55,
+      "answer": "8.9% of entry-level data jobs mention Excel.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        8.9
+      ],
+      "routing_ok": true,
+      "seconds": 13.13,
+      "answer": "8.9% of entry-level data jobs mention Excel.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Excel_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 9.38,
+      "answer": "I am sorry, but I am currently unable to compute statistics for Excel mentions in entry-level data jobs.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        2.0,
+        100.0
+      ],
+      "routing_ok": false,
+      "seconds": 3.85,
+      "answer": "Based on the provided job postings, there are 2 jobs located in Kuala Lumpur that are entry-level/internships (Business Analyst - Intern and Analytics Audit and Assurance - Associate). Both of them require Power BI. \n\nTherefore, **100%** of the entry-level data jobs in Kuala Lumpur listed in the postings require Power BI.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Power BI_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        921.0,
+        6.2
+      ],
+      "routing_ok": true,
+      "seconds": 4.78,
+      "answer": "Out of 921 entry-level data jobs in Kuala Lumpur, 6.2% require Power BI. Make sure to highlight your dashboarding skills on your resume to stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        921.0,
+        6.2
+      ],
+      "routing_ok": true,
+      "seconds": 4.78,
+      "answer": "Out of 921 entry-level data jobs in Kuala Lumpur, 6.2% require Power BI. Make sure to highlight your dashboarding skills on your resume to stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        6.2
+      ],
+      "routing_ok": true,
+      "seconds": 11.43,
+      "answer": "6.2% of entry-level data jobs in Kuala Lumpur require Power BI.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Power BI_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.76,
+      "answer": "I am currently unable to calculate the exact percentage of jobs requiring Power BI. However, you can search for Power BI roles directly to find current openings!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        5.0,
+        2.0,
+        1.0,
+        2.0,
+        2.0,
+        1.0,
+        2.0,
+        100.0
+      ],
+      "routing_ok": false,
+      "seconds": 3.99,
+      "answer": "Based on the provided job postings:\n\n1. **Total jobs:** 5\n2. **Entry-level data jobs (Intern / Junior):** 2 jobs ([1] Business Analyst - Intern, [2] Junior Data Analyst)\n3. **Entry-level jobs requiring Power BI:** 2 jobs ([1] and [2])\n\n**Percentage:** 100% of the entry-level data jobs require Power BI.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Power BI_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.3
+      ],
+      "routing_ok": true,
+      "seconds": 4.99,
+      "answer": "7.3% of early-career data jobs require Power BI.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.3
+      ],
+      "routing_ok": true,
+      "seconds": 4.99,
+      "answer": "7.3% of early-career data jobs require Power BI.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.3
+      ],
+      "routing_ok": true,
+      "seconds": 9.17,
+      "answer": "7.3% of early-career data jobs require Power BI.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Power BI_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.3,
+      "answer": "I can only help you find and explore early-career data jobs in Malaysia. Would you like me to search for jobs requiring Power BI instead?",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        100.0
+      ],
+      "routing_ok": false,
+      "seconds": 3.24,
+      "answer": "Based on the provided job postings, there is 1 data-related job located in Kuala Lumpur (job_id 74272419, Analytics Audit and Assurance - Associate at Deloitte), and it mentions Tableau. Therefore, **100%** of the listed data jobs in Kuala Lumpur mention Tableau.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Tableau_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.39,
+      "answer": "15.2% of entry-level data jobs in Kuala Lumpur mention Tableau.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.39,
+      "answer": "15.2% of entry-level data jobs in Kuala Lumpur mention Tableau.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.08,
+      "answer": "15.2% of entry-level data jobs in Kuala Lumpur mention Tableau.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Tableau_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.65,
+      "answer": "I'm sorry, but I don't have access to the specific statistics for Tableau mentions in Kuala Lumpur right now. I can help you search for jobs or update your profile instead.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 2.09,
+      "answer": "Based on the provided job postings, 0% of the entry-level data jobs mention Tableau.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Tableau_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        4.7
+      ],
+      "routing_ok": true,
+      "seconds": 5.72,
+      "answer": "4.7% of entry-level data jobs mention Tableau. Make sure to highlight this tool on your resume if you know it!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        4.7
+      ],
+      "routing_ok": true,
+      "seconds": 5.72,
+      "answer": "4.7% of entry-level data jobs mention Tableau. Make sure to highlight this tool on your resume if you know it!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 200.33,
+      "answer": "14.7% of entry-level data jobs mention Tableau.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Tableau_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 10.06,
+      "answer": "I am currently unable to calculate specific percentages from the dataset, but I can help you find early-career data jobs that require Tableau if you'd like!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        0.0,
+        2.0
+      ],
+      "routing_ok": false,
+      "seconds": 4.19,
+      "answer": "Based on the provided job postings, there is **0%** of entry-level data jobs in Kuala Lumpur that require Statistics. \n\nHere is the breakdown:\n* There are 2 data jobs located in Kuala Lumpur City Centre: **Data Engineer (Cantonese Speaker)** at Cognizant Technology Solutions and **Data scientist** at AITEK (M) SDN. BHD. Neither of these positions lists Statistics as a required skill, nor are they explicitly designated as entry-level.\n* The only job in the list requiring Statistics is the **Junior Data Analyst** at Mega Fortris Berhad, but that is located in Klang District.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Statistics_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        921.0,
+        6.5
+      ],
+      "routing_ok": true,
+      "seconds": 5.61,
+      "answer": "Out of 921 entry-level data jobs in Kuala Lumpur, 6.5% require Statistics.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        921.0,
+        6.5
+      ],
+      "routing_ok": true,
+      "seconds": 5.61,
+      "answer": "Out of 921 entry-level data jobs in Kuala Lumpur, 6.5% require Statistics.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 9.18,
+      "answer": "21.3% of entry-level data jobs in Kuala Lumpur require Statistics.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Statistics_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 18.69,
+      "answer": "I am currently unable to compute exact statistics for jobs requiring Statistics, but I can help you search for entry-level data jobs matching your skills!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        5.0,
+        3.0,
+        1.0,
+        1.0,
+        1.0,
+        100.0,
+        2.0,
+        50.0
+      ],
+      "routing_ok": false,
+      "seconds": 9.18,
+      "answer": "Based on the provided job postings, there are 5 total jobs. \n\n1. **Junior Data Analyst** (Mega Fortris Berhad) [3] is an entry-level data job and requires **Statistics**.\n2. **Data Scientist** (Motorola Solutions Malaysia Sdn Bhd) [1] requires **Statistics**, but is not explicitly designated as junior/entry-level.\n\nAssuming \"entry-level data jobs\" refers specifically to the Junior Data Analyst role:\n* Total entry-level data jobs: 1 (Job ID 74988965)\n* Entry-level data jobs requiring Statistics: 1\n\nTherefore, **100%** of the entry-level data jobs require Statistics. \n\n*(If considering all data-",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Statistics_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.7
+      ],
+      "routing_ok": true,
+      "seconds": 7.65,
+      "answer": "7.7% of entry-level data jobs require Statistics.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.7
+      ],
+      "routing_ok": true,
+      "seconds": 7.65,
+      "answer": "7.7% of entry-level data jobs require Statistics.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.7
+      ],
+      "routing_ok": true,
+      "seconds": 12.25,
+      "answer": "7.7% of entry-level data jobs require Statistics. Highlighting statistical knowledge in your resume can help you stand out for these roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Statistics_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.41,
+      "answer": "I am currently unable to calculate the exact percentage of jobs requiring Statistics. You can search for data jobs mentioning Statistics to find relevant positions.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        4.0,
+        2.0,
+        3.0,
+        4.0,
+        1.0,
+        4.0,
+        3.0,
+        4.0,
+        75.0
+      ],
+      "routing_ok": false,
+      "seconds": 1.74,
+      "answer": "Based on the provided job postings, none of the listings explicitly state their experience level (e.g., \"entry-level\"). However, looking at all 4 data-related jobs located in Kuala Lumpur ([2], [3], and [4] for Data Scientist, and [1] for Data Engineer):\n\n* **Total data jobs in Kuala Lumpur:** 4\n* **Jobs mentioning Machine Learning:** 3 (ExxonMobil, Upscale Sdn Bhd, and 4Fingers Crispy Chicken)\n\nTherefore, **75%** of the data jobs in Kuala Lumpur mention Machine Learning.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Machine Learning_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 27.68,
+      "answer": "Around 11.7% of entry-level data jobs in Kuala Lumpur mention Machine Learning. Highlighting ML projects in your resume can help you stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 27.68,
+      "answer": "Around 11.7% of entry-level data jobs in Kuala Lumpur mention Machine Learning. Highlighting ML projects in your resume can help you stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "error": "ERROR LLM request failed at https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: HTTP 429 Too Many Requests - You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google"
+    },
+    {
+      "id": "skill_Machine Learning_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 85.81,
+      "answer": "I'm sorry, but I currently cannot compute specific statistics. I can help you find early-career data jobs matching your skills instead!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        5.0,
+        4.0,
+        1.0,
+        5.0,
+        4.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        80.0,
+        4.0,
+        5.0
+      ],
+      "routing_ok": false,
+      "seconds": 5.19,
+      "answer": "Based on the provided job postings, there are 5 data-related jobs (4 Data Scientists and 1 Business Intelligence Analyst). \n\n- Out of these 5 jobs, 4 mention **Machine Learning** (Jobs [1], [2], [3], and [4]).\n- None of the job postings explicitly specify an \"entry-level\" requirement in their descriptions, but considering all 5 listed data jobs, **80%** (4 out of 5) mention Machine Learning.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Machine Learning_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.08,
+      "answer": "10.8% of entry-level data jobs mention Machine Learning. Highlight this skill in your resume if you are targeting these roles!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.08,
+      "answer": "10.8% of entry-level data jobs mention Machine Learning. Highlight this skill in your resume if you are targeting these roles!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 13.82,
+      "answer": "10.8% of entry-level data jobs mention Machine Learning.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Machine Learning_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 20.89,
+      "answer": "I cannot compute exact percentages at the moment, but many early-career data roles value familiarity with Machine Learning alongside core skills like SQL and Python. Let me know if you would like to search for data jobs!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        2.0,
+        1.0,
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 4.51,
+      "answer": "Based on the provided job postings, there are 2 data jobs located in Kuala Lumpur City Centre ([1] Data Engineer and [4] Data Scientist). None of these jobs list \"R\" as a required skill, nor are they explicitly stated as entry-level (though one is an intern role in Bangsar South). \n\nTherefore, **0%** of the data jobs in Kuala Lumpur require R.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_R_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 29.47,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 4.3% require R. Focus on mastering SQL and Python first, as they appear much more frequently in local job postings.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 29.47,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 4.3% require R. Focus on mastering SQL and Python first, as they appear much more frequently in local job postings.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 14.1,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 12 jobs require R, which is 4.3%.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_R_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 3.66,
+      "answer": "I can only help you find early-career data jobs and provide career guidance for the Malaysian market.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 1.17,
+      "answer": "Based on the provided job postings, none of the listed jobs require the skill \"R\". Therefore, the percentage is **0%**.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_R_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1859.0,
+        1.8
+      ],
+      "routing_ok": true,
+      "seconds": 14.68,
+      "answer": "Out of 1859 entry-level data jobs, 34 require R, which is 1.8%.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1859.0,
+        1.8
+      ],
+      "routing_ok": true,
+      "seconds": 14.68,
+      "answer": "Out of 1859 entry-level data jobs, 34 require R, which is 1.8%.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.06,
+      "answer": "Out of all early-career data jobs, 5.8% require R.\n\nTip: While Python is more common, knowing R can still be a differentiator for specific analytical roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_R_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.3,
+      "answer": "I am unable to retrieve the exact percentage of jobs requiring R at the moment, but I can help you search for entry-level data jobs requiring R if you'd like!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_AWS_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 2.51,
+      "answer": "Based on the provided job postings, 0% of the data jobs in Kuala Lumpur mention AWS.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_AWS_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 14.72,
+      "answer": "11.3% of entry-level data jobs in Kuala Lumpur mention AWS. Highlighting cloud skills on your resume can help you stand out for these positions.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_AWS_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 14.72,
+      "answer": "11.3% of entry-level data jobs in Kuala Lumpur mention AWS. Highlighting cloud skills on your resume can help you stand out for these positions.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_AWS_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 10.1,
+      "answer": "11.3% of entry-level data jobs in Kuala Lumpur mention AWS.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_AWS_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.05,
+      "answer": "I can only help with early-career data jobs and matching you with suitable roles, and I am unable to compute statistics at the moment.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_AWS_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 2.08,
+      "answer": "Based on the provided job postings, 0% of the entry-level data jobs mention AWS (none of the listings list AWS as a required skill).",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_AWS_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.66,
+      "answer": "8.6% of entry-level data jobs mention AWS.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_AWS_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.66,
+      "answer": "8.6% of entry-level data jobs mention AWS.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_AWS_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 9.18,
+      "answer": "8.6% of entry-level data jobs mention AWS. Adding cloud platforms like AWS to your resume can help you stand out for these roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_AWS_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 2.41,
+      "answer": "I am sorry, but I cannot compute specific percentages right now. I can help you find and recommend early-career data jobs tailored to your skills!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Data Visualization_sub",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 2.42,
+      "answer": "Based on the provided job postings, there is **1** data job located in Kuala Lumpur City Centre ([1] Data Engineer at Cognizant Technology Solutions). However, this job requires SAP and SQL, but does **not** list Data Visualization as a required skill. \n\nTherefore, 0% of the data jobs in Kuala Lumpur from the listings require Data Visualization.",
+      "llm_calls": 1
+    },
+    {
+      "id": "skill_Data Visualization_sub",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.5
+      ],
+      "routing_ok": true,
+      "seconds": 11.95,
+      "answer": "Out of all entry-level data jobs in Kuala Lumpur, 7.5% require Data Visualization skills.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Data Visualization_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.5
+      ],
+      "routing_ok": true,
+      "seconds": 11.95,
+      "answer": "Out of all entry-level data jobs in Kuala Lumpur, 7.5% require Data Visualization skills.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Data Visualization_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7.5
+      ],
+      "routing_ok": true,
+      "seconds": 10.53,
+      "answer": "Out of all entry-level data jobs in Kuala Lumpur, 7.5% require Data Visualization skills.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Data Visualization_sub",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.51,
+      "answer": "I cannot calculate exact statistics at the moment, but I can help you search for early-career data jobs instead!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Data Visualization_all",
+      "type": "stats",
+      "mode": "plain_rag",
+      "error": "ERROR Cannot reach LLM at https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "id": "skill_Data Visualization_all",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "error": "ERROR Cannot reach LLM at https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "id": "skill_Data Visualization_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 158.22,
+      "answer": "25.5% of entry-level data jobs require Data Visualization.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Data Visualization_all",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.29,
+      "answer": "I am currently unable to compute exact statistics, but I can help you search for entry-level data jobs that require data visualization skills.",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_True",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        4.0
+      ],
+      "routing_ok": false,
+      "seconds": 3.77,
+      "answer": "Based on the provided job postings, there are no salary figures listed for entry-level data jobs in Kuala Lumpur (Job [1] Data Engineer and Job [4] Business Analyst - Intern both have a salary of \"None RM/month\"). Therefore, the average monthly salary cannot be determined from the available data.",
+      "llm_calls": 1
+    },
+    {
+      "id": "salary_True",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.29,
+      "answer": "The average monthly salary for entry-level data jobs in Kuala Lumpur is RM 6,834 based on available salary data.",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_True",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.29,
+      "answer": "The average monthly salary for entry-level data jobs in Kuala Lumpur is RM6,834 based on available salary data.",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_True",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.8,
+      "answer": "The average monthly salary for data jobs in Kuala Lumpur is RM 6,834.00 based on 51 jobs with listed salaries out of 282 total jobs.",
+      "llm_calls": 3
+    },
+    {
+      "id": "salary_True",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.95,
+      "answer": "I can only help with early-career data jobs and do not have access to specific salary statistics at the moment. Would you like me to search for some data analyst or business analyst roles for you instead?",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_False",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7000.0,
+        3.0,
+        2.0,
+        4.0,
+        7000.0
+      ],
+      "routing_ok": false,
+      "seconds": 6.41,
+      "answer": "Based on the provided job postings, there is only one entry-level data job with a specified salary:\n\n* **Business Intelligence Analyst** at Big Pharmacy Healthcare Sdn Bhd (Petaling): **7,000 RM/month** [3]\n\n*(Note: The \"Business Analyst - Intern\" at N2N [2] and \"Data Scientist\" at Motorola Solutions [4] do not have salary information listed.)* \n\nTherefore, the average monthly salary for the available entry-level data job is **7,000 RM/month**.",
+      "llm_calls": 1
+    },
+    {
+      "id": "salary_False",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 3.46,
+      "answer": "The average monthly salary for entry-level data jobs is RM 5,903. Make sure to highlight your core technical skills to negotiate within this range.",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_False",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 3.46,
+      "answer": "The average monthly salary for entry-level data jobs is RM5,903. Make sure to highlight your core technical skills to negotiate within this range.",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_False",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 9.9,
+      "answer": "The average monthly salary of entry-level data jobs is RM 5903 based on 129 jobs with reported salaries.",
+      "llm_calls": 3
+    },
+    {
+      "id": "salary_False",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.53,
+      "answer": "I am currently unable to calculate the average salary as the statistics tool is unavailable. Let me know if you would like to search for early-career data jobs instead!",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_True",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0
+      ],
+      "routing_ok": false,
+      "seconds": 4.92,
+      "answer": "Based on the provided job postings, there is **1** entry-level data job in Kuala Lumpur:\n\n* **Job ID 74492933**: Business Analyst - Intern at N2N (located in Bangsar South, which is a commercial development in Kuala Lumpur). *(Note: Internships are generally considered entry-level).*\n\n*(Note: While Job ID 74675045 is also in Kuala Lumpur City Centre, it is for a Data Scientist role and does not specify an entry-level or intern status).*",
+      "llm_calls": 1
+    },
+    {
+      "id": "count_True",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 8.33,
+      "answer": "There are 282 entry-level data jobs in Kuala Lumpur.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_True",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 8.33,
+      "answer": "There are 282 entry-level data jobs in Kuala Lumpur.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_True",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 10.41,
+      "answer": "There are 282 entry-level data jobs in Kuala Lumpur.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_True",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.26,
+      "answer": "I am currently unable to retrieve the exact count of jobs in Kuala Lumpur, but I can help you search for available entry-level data roles based on your skills!",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_False",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        3.0,
+        4.0
+      ],
+      "routing_ok": false,
+      "seconds": 2.74,
+      "answer": "Based on the provided job postings, there is **1** explicitly entry-level/internship data job listed:\n\n* **[3] Business Analyst - Intern** at N2N (Bangsar South). \n\n*(Note: There is also one \"Junior\" data role\u2014[4] Junior Data Analyst at Mega Fortris Berhad\u2014though the posting does not explicitly use the word \"entry-level\".)*",
+      "llm_calls": 1
+    },
+    {
+      "id": "count_False",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 13.21,
+      "answer": "There are 591 entry-level data jobs available in the dataset. Focus on roles that match your core skills to narrow down the best options for your early career.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_False",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 13.21,
+      "answer": "There are 591 entry-level data jobs available in the dataset. Focus on roles that match your core skills to narrow down the best options for your early career.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_False",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 7.84,
+      "answer": "There are 591 entry-level data jobs available in the dataset.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_False",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.3,
+      "answer": "I can only help with early-career data jobs, but I am currently unable to retrieve specific job statistics. Feel free to ask me to search for jobs matching your skills!",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_Low",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": false,
+      "seconds": 2.39,
+      "answer": "Based on the provided job postings, there is no mention of \"competition\" levels for any of the jobs. Therefore, I cannot determine how many entry-level data jobs have low competition.",
+      "llm_calls": 1
+    },
+    {
+      "id": "count_Low",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.86,
+      "answer": "There are 108 entry-level data jobs with low competition. Focus on roles that match your core stack to stand out even further.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_Low",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.86,
+      "answer": "There are 108 entry-level data jobs with low competition. Focus on roles that match your core stack to stand out even further.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_Low",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 17.37,
+      "answer": "There are 108 entry-level data jobs with low competition. Tip: Use your skills in a search to find these less crowded roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_Low",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 5.88,
+      "answer": "I can only help you find and analyze early-career data jobs. Please feel free to ask for job recommendations based on your skills!",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_High",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": false,
+      "seconds": 2.53,
+      "answer": "Based on the provided job postings, there is no information regarding the \"competition\" level for any of the jobs. Therefore, I cannot answer how many entry-level data jobs have high competition.",
+      "llm_calls": 1
+    },
+    {
+      "id": "count_High",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 2.96,
+      "answer": "There are 142 entry-level data jobs with high competition. Focus on roles with lower competition levels to increase your chances.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_High",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 2.96,
+      "answer": "There are 142 entry-level data jobs with high competition. Focus on roles with lower competition levels to increase your chances.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_High",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 10.89,
+      "answer": "There are 142 entry-level data jobs that have high competition.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_High",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 10.5,
+      "answer": "I cannot retrieve exact statistics at the moment, but I can help you find less crowded early-career data roles. Would you like to search for low-competition jobs instead?",
+      "llm_calls": 2
+    },
+    {
+      "id": "internships",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0
+      ],
+      "routing_ok": false,
+      "seconds": 2.72,
+      "answer": "Based on the provided job postings, there is **1** internship position (job_id 74492933 for a Business Analyst - Intern).",
+      "llm_calls": 1
+    },
+    {
+      "id": "internships",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        591.0
+      ],
+      "routing_ok": true,
+      "seconds": 11.73,
+      "answer": "Out of 591 total entry-level data jobs, 26 are internships. Focus on highlighting any practical project experience in your resume to stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "internships",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        591.0
+      ],
+      "routing_ok": true,
+      "seconds": 11.73,
+      "answer": "Out of 591 total entry-level data jobs, 26 are internships. Focus on highlighting any practical project experience in your resume to stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "internships",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 39.64,
+      "answer": "There are 26 entry-level data jobs that are internships. Apply early to secure your spot.",
+      "llm_calls": 3
+    },
+    {
+      "id": "internships",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.32,
+      "answer": "I am unable to retrieve the count of internship data jobs right now, but I can help you find full-time early-career data analyst, business analyst, and junior data scientist positions.",
+      "llm_calls": 2
+    },
+    {
+      "id": "contract",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0
+      ],
+      "routing_ok": false,
+      "seconds": 4.26,
+      "answer": "Based on the provided job postings, there is **1** entry-level data job that is a contract role (Job ID 76071224: Financial Analyst - Contract Management at CBRE).",
+      "llm_calls": 1
+    },
+    {
+      "id": "contract",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 3.54,
+      "answer": "There are 75 entry-level data jobs that are contract roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "contract",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 3.54,
+      "answer": "There are 75 entry-level data jobs that are contract roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "contract",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 11.34,
+      "answer": "There are 75 entry-level data jobs that are contract roles. Consider checking if these offer a path to permanent employment if stability is your priority.",
+      "llm_calls": 3
+    },
+    {
+      "id": "contract",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.97,
+      "answer": "I can only help with searching for early-career data jobs and providing career advice. Let me know if you would like to search for available roles!",
+      "llm_calls": 2
+    },
+    {
+      "id": "part_time",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        0.0
+      ],
+      "routing_ok": false,
+      "seconds": 3.03,
+      "answer": "Based on the provided job postings, none of the listings specify that the jobs are part-time (all lack remote work options and part-time designations, though two are internships/junior roles: Business Analyst - Intern and Junior Data Analyst). Therefore, there are **0** part-time entry-level data jobs listed.",
+      "llm_calls": 1
+    },
+    {
+      "id": "part_time",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 3.97,
+      "answer": "There are 1 entry-level data jobs that are part-time. Make sure to check the job details for specific schedule requirements!",
+      "llm_calls": 2
+    },
+    {
+      "id": "part_time",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 3.97,
+      "answer": "There are 1 entry-level data jobs that are part-time. Make sure to check the job details for specific schedule requirements!",
+      "llm_calls": 2
+    },
+    {
+      "id": "part_time",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 10.25,
+      "answer": "There are 1 entry-level data job listed as part-time.",
+      "llm_calls": 3
+    },
+    {
+      "id": "part_time",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 6.06,
+      "answer": "I can only help with early-career data jobs, and I don't have information on part-time positions in my dataset.",
+      "llm_calls": 2
+    },
+    {
+      "id": "with_salary",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        7000.0
+      ],
+      "routing_ok": false,
+      "seconds": 6.29,
+      "answer": "Based on the provided job postings, there is **1** entry-level data job (Business Intelligence Analyst at Big Pharmacy Healthcare Sdn Bhd) that states a salary (7000 RM/month).",
+      "llm_calls": 1
+    },
+    {
+      "id": "with_salary",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        591.0
+      ],
+      "routing_ok": true,
+      "seconds": 14.21,
+      "answer": "Out of the 591 total entry-level data jobs, 129 state a salary.",
+      "llm_calls": 2
+    },
+    {
+      "id": "with_salary",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        591.0
+      ],
+      "routing_ok": true,
+      "seconds": 14.21,
+      "answer": "Out of the 591 total entry-level data jobs, 129 state a salary.",
+      "llm_calls": 2
+    },
+    {
+      "id": "with_salary",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        591.0
+      ],
+      "routing_ok": true,
+      "seconds": 10.51,
+      "answer": "Out of 591 total entry-level data jobs, 129 state a salary.",
+      "llm_calls": 3
+    },
+    {
+      "id": "with_salary",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 41.63,
+      "answer": "I currently cannot retrieve the exact number of jobs stating a salary. Let me know if you'd like to search for early-career data jobs instead!",
+      "llm_calls": 2
+    },
+    {
+      "id": "max_salary",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        7000.0,
+        3.0
+      ],
+      "routing_ok": false,
+      "seconds": 5.18,
+      "answer": "Based on the provided job postings, the highest monthly salary among entry-level data jobs is **7,000 RM/month** for the **Business Intelligence Analyst** position at Big Pharmacy Healthcare Sdn Bhd [3].",
+      "llm_calls": 1
+    },
+    {
+      "id": "max_salary",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.06,
+      "answer": "The highest monthly salary among entry-level data jobs is RM 35,000.",
+      "llm_calls": 2
+    },
+    {
+      "id": "max_salary",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.06,
+      "answer": "The highest monthly salary among entry-level data jobs is RM35,000.",
+      "llm_calls": 2
+    },
+    {
+      "id": "max_salary",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 11.22,
+      "answer": "The highest monthly salary among entry-level data jobs is RM 35,000.",
+      "llm_calls": 3
+    },
+    {
+      "id": "max_salary",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 4.56,
+      "answer": "I apologize, but I am currently unable to retrieve specific salary statistics. Please feel free to ask me about finding early-career data jobs!",
+      "llm_calls": 2
+    },
+    {
+      "id": "top_skills",
+      "type": "stats",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [
+        1.0,
+        3.0,
+        4.0,
+        3.0,
+        1.0,
+        3.0,
+        4.0,
+        2.0,
+        1.0,
+        3.0,
+        2.0,
+        3.0,
+        4.0,
+        2.0,
+        3.0,
+        4.0,
+        2.0,
+        2.0,
+        4.0
+      ],
+      "routing_ok": false,
+      "seconds": 7.7,
+      "answer": "Based on the provided job postings, the top skills mentioned across the entry-level/junior data roles (jobs [1], [3], and [4]) and the number of jobs mentioning each are:\n\n1. **Data Visualization** - 3 jobs ([1], [3], [4])\n2. **SQL** - 2 jobs ([1], [3])\n3. **Excel** - 2 jobs ([3], [4])\n4. **Power BI** - 2 jobs ([3], [4])\n5. **Statistics** - 2 jobs ([2], [4])",
+      "llm_calls": 1
+    },
+    {
+      "id": "top_skills",
+      "type": "stats",
+      "mode": "lesscrowd",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 21.09,
+      "answer": "Here are the top 5 skills required in entry-level data jobs:\n1. SQL: 197 jobs\n2. Communication: 189 jobs\n3. Excel: 165 jobs\n4. Data Visualization: 151 jobs\n5. Statistics: 144 jobs\nMake sure to highlight these in your resume to stand out.",
+      "llm_calls": 2
+    },
+    {
+      "id": "top_skills",
+      "type": "stats",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "routing_ok": true,
+      "seconds": 21.09,
+      "answer": "Here are the top 5 skills required in entry-level data jobs:\n1. SQL: 197 jobs\n2. Communication: 189 jobs\n3. Excel: 165 jobs\n4. Data Visualization: 151 jobs\n5. Statistics: 144 jobs\nMake sure to highlight these in your resume to stand out.",
+      "llm_calls": 2
+    },
+    {
+      "id": "top_skills",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "error": "ERROR Cannot reach LLM at https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "id": "top_skills",
+      "type": "stats",
+      "mode": "lesscrowd_no_sql",
+      "error": "ERROR Cannot reach LLM at https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "id": "reco_SQL_Excel",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "error": "ERROR Cannot reach LLM at https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "id": "reco_SQL_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 707.69,
+      "answer": "Here are some less crowded entry-level data roles matching your skills in SQL and Excel:\n\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n3. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 73659030)\n4. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n5. Financial Analyst Intern at CIEF Worldwide Sdn Bhd - Low (job 76435954)\n\nHighlight your Excel and SQL proficiency prominently on your res",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_SQL_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 707.69,
+      "answer": "Here are some less crowded entry-level data roles matching your skills in SQL and Excel:\n\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n3. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 73659030)\n4. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n5. Financial Analyst Intern at CIEF Worldwide Sdn Bhd - Low (job 76435954)\n\nHighlight your Excel and SQL proficiency prominently on your res",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_SQL_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.62,
+      "answer": "Here are some less crowded entry-level data roles matching your skills:\n1. Financial Analyst at Huntsman Global Business Services Sdn Bhd - Low (job 72329697)\n2. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 72914200)\n3. Sustainability Data Analyst at Averis Sdn Bhd - Low (job 76657263)\n4. \u6570\u636e\u5904\u7406\u4e13\u5458 Junior Data Analyst at GfK Retail and Technology Malaysia Sdn.Bhd - Low (job 74153676)\n5. Financial Analyst - Contract Management at CBRE - Low (job 76071224)\n\nTip: Highlight your SQL and Excel proficiency on your resume to stand out for these low-competition positions.",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_SQL_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.6,
+      "answer": "Here are some low-competition entry-level jobs matching your profile:\n\n1. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n2. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 73659030)\n3. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n4. Financial Analyst at Huntsman Global Business Services Sdn Bhd - Low (job 72329697)\n5. Sustainability Data Analyst at Averis Sdn Bhd - Low (job 76657263)\n\nTip: Emphasize your SQL and Excel experience in your applications.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_SQL",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "precision_at_5": 0.6,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": false,
+      "seconds": 1.05,
+      "answer": "Based on your skills in Python and SQL, here is an entry-level job recommendation from the listings:\n\n* **Data Engineer** at NTT Data Corporation (Kuala Lumpur) [5]\n  * **Skills required:** Python, SQL, Communication, Excel, Spark [5]\n  * **Why it fits:** It directly matches your core skills (Python and SQL) and is categorized as an entry-level/specific data role compared to broader business roles.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.36,
+      "answer": "Here are some less crowded entry-level data roles matching your Python and SQL skills:\n\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Experimentation Data Scientist at SEEK - Low (job 75821588)\n3. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n4. Data Scientist at SEEK - Low (job 74924622)\n5. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n\nHighlight your Python and SQL projects prominently in your applications to stand out.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.36,
+      "answer": "Here are some less crowded entry-level data roles matching your Python and SQL skills:\n\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Experimentation Data Scientist at SEEK - Low (job 75821588)\n3. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n4. Data Scientist at SEEK - Low (job 74924622)\n5. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n\nHighlight your Python and SQL projects prominently in your applications to stand out.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 0.8,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 4.26,
+      "answer": "Here are some low-competition data roles matching your Python and SQL skills:\n\n1. Analytics Consultant at Experian (Malaysia) Sdn Bhd - Low (job 74361149)\n2. AML/Risk control Data analyst at Kenanga Guestserve Solution Sdn Bhd - Low (job 74928185)\n3. Business Analyst -Financial Markets at Standard Chartered Bank - Low (job 75914643)\n4. IT Business Analyst (Supply Chain) at Vinda Group SEA - Low (job 74259389)\n5. IT Business Analyst - SAP FICO (Revenue Accounting & Recognition) at Hilti (Malaysia) Sdn Bhd - Low (job 74336010)\n\nTip: Highlight your Python and SQL experience prominently in your ap",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_Python_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.49,
+      "answer": "Here are some more less crowded entry-level data roles matching your skills:\n1. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n2. Data Scientist at SEEK - Low (job 74924622)\n3. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n4. Analytics Consultant at Experian (Malaysia) Sdn Bhd - Low (job 74361149)\n5. AML/Risk control Data analyst at Kenanga Guestserve Solution Sdn Bhd - Low (job 74928185)\nMake sure to highlight your Python and SQL projects in your resume.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "precision_at_5": 0.8,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": false,
+      "seconds": 5.8,
+      "answer": "Based on your skills in **Power BI** and **Excel**, here are some suitable entry-level data roles from the listings:\n\n1. **Junior Data Analyst** at Mega Fortris Berhad (Klang District) [2]\n   - **Skills required:** Communication, Data Visualization, Excel, Power BI, Statistics.\n\n2. **Data Analyst** at PLANET TELECOMS MANAGED SERVICES SDN BHD (Jalan Imbi, KL) [3]\n   - **Salary:** 4,150 RM/month\n   - **Skills required:** Communication, Data Visualization, Excel, Power BI.\n\n3. **Junior Data Analyst** at Oriental Fortune Trading Malaysia Sdn Bhd (Petaling) [4]\n   - **Salary:** 3,650 RM/month\n   - ",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.07,
+      "answer": "Here are some less crowded entry-level data jobs matching your skills in Power BI and Excel:\n1. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n2. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n3. Executive Business Analyst - Financial Planning at Robert Bosch Power Tools Sdn Bhd - Low (job 76129126)\n4. Master Data Specialist at Entegris (Malaysia) Sdn Bhd - Low (job 75733609)\n5. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n\nTip: Highlight your Excel and Power BI dashboard ",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.07,
+      "answer": "Here are some less crowded entry-level data jobs matching your skills in Power BI and Excel:\n1. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n2. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n3. Executive Business Analyst - Financial Planning at Robert Bosch Power Tools Sdn Bhd - Low (job 76129126)\n4. Master Data Specialist at Entegris (Malaysia) Sdn Bhd - Low (job 75733609)\n5. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n\nTip: Highlight your Excel and Power BI dashboard ",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 4.72,
+      "answer": "Here are some low competition entry-level data roles matching your skills:\n1. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n2. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n3. Data Scientist at SEEK - Low (job 74924622)\n4. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n5. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 73659030)\n\nTip: Highlight your proficiency in Excel and Power BI prominently in your resume.",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.49,
+      "answer": "Here are some less crowded entry-level data roles matching your Excel and Power BI skills:\n\n1. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n2. Business Analyst for Procurement (SAP/Power BI) - MNC in Bayan Lepas at AGENSI PEKERJAAN JS STAFFING SERVICES SDN BHD - Low (job 76577476)\n3. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n4. Data Scientist at SEEK - Low (job 74924622)\n5. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n\nTip: Highlight your dashb",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Tableau_SQL",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "precision_at_5": 0.6,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": false,
+      "seconds": 1.19,
+      "answer": "Based on your skills in Tableau and SQL, here is a recommended job posting:\n\n* **DATA ANALYST, EXECUTIVE** at **myNEWS HOLDINGS BERHAD** (Job ID: 72344962)\n  * **Location:** Kuala Lumpur City Centre\n  * **Skills Matched:** Tableau, SQL\n  * **Why it fits:** This role specifically requires both Tableau and SQL, matching your exact skill set in a corporate setting.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Tableau_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.61,
+      "answer": "Here are some less crowded entry-level data roles matching your SQL and Tableau skills:\n\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n3. Data Scientist at SEEK - Low (job 74924622)\n4. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n5. Executive (Digital & Analytics) at KLCC (Holdings) Sdn Bhd - Low (job 74027432)\n\nTip: Highlight your SQL and Tableau projects prominently in your resume to stand out further.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Tableau_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.61,
+      "answer": "Here are some less crowded entry-level data roles matching your SQL and Tableau skills:\n\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n3. Data Scientist at SEEK - Low (job 74924622)\n4. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n5. Executive (Digital & Analytics) at KLCC (Holdings) Sdn Bhd - Low (job 74027432)\n\nTip: Highlight your SQL and Tableau projects prominently in your resume to stand out further.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Tableau_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 9.58,
+      "answer": "Here are some low-competition data roles matching your skills:\n\n1. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n2. Financial Analyst at Siemens Energy Sdn. Bhd. - Low (job 74542350)\n3. Experimentation Data Scientist at SEEK - Low (job 75821588)\n4. Analytics Consultant at Experian (Malaysia) Sdn Bhd - Low (job 74361149)\n5. IT Business Analyst (Supply Chain) at Vinda Group SEA - Low (job 74259389)\n\nHighlight your SQL and Tableau projects to stand out for these positions.",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_Tableau_SQL",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.23,
+      "answer": "Here are some more less crowded entry-level roles for you:\n1. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n2. Data Scientist at SEEK - Low (job 74924622)\n3. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n4. Executive (Digital & Analytics) at KLCC (Holdings) Sdn Bhd - Low (job 74027432)\n5. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n\nTip: Tailor your resume to highlight your SQL and Tableau expertise.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_MachineLearning",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": false,
+      "seconds": 1.71,
+      "answer": "Based on your skills in Python and Machine Learning, here is a recommended less crowded, specialized role from the job postings:\n\n* **Data Engineer/Computer Vision Engineer** (Job ID: 74653606) at **IDC Technologies** (Kuala Lumpur / Remote)\n  * **Why it fits:** Computer Vision is a specialized subset of AI/ML that is typically less crowded than general data science roles. It also offers the flexibility of remote work. \n  * **Required skills you have:** Python, Machine Learning, Git. \n  * *Note:* You will need to pick up ETL and SQL for this role.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_MachineLearning",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 0.8,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.85,
+      "answer": "Here are some less crowded data roles matching your skills:\n1. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n2. Data Scientist at SEEK - Low (job 74924622)\n3. Executive, Data Analytics - Group Internal Audit at CIMB Bank Berhad - Low (job 76405018)\n4. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n5. Financial Reporting Analyst at Technology One Limited - Low (job 74116548)\nTailor your resume to highlight your Python and machine learning projects.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_MachineLearning",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 0.8,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.85,
+      "answer": "Here are some less crowded data roles matching your skills:\n1. Data Scientist at Keysight Technologies Malaysia Sdn. Bhd. - Low (job 73562064)\n2. Data Scientist at SEEK - Low (job 74924622)\n3. Executive, Data Analytics - Group Internal Audit at CIMB Bank Berhad - Low (job 76405018)\n4. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n5. Financial Reporting Analyst at Technology One Limited - Low (job 74116548)\nTailor your resume to highlight your Python and machine learning projects.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Python_MachineLearning",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 0.6,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 9.09,
+      "answer": "Here are some less crowded entry-level data roles matching your Python and Machine Learning skills:\n\n1. Master Data Specialist at Korn Ferry (Agensi Pekerjaan Futurestep Worldwide (M) Sdn Bhd) - Low (job 74084886)\n2. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n3. Experimentation Data Scientist at SEEK - Low (job 75821588)\n4. Analytics Consultant at Experian (Malaysia) Sdn Bhd - Low (job 74361149)\n5. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n\nTip: Highlight your Python projects on your resume to stand",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_Python_MachineLearning",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 0.4,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 4.86,
+      "answer": "Here are some additional less crowded entry-level data roles matching your profile:\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Financial Reporting Analyst at Technology One Limited - Low (job 74116548)\n3. Master Data Specialist (R-485782) at Korn Ferry (Agensi Pekerjaan Futurestep Worldwide (M) Sdn Bhd) - Low (job 74084886)\n4. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n5. Experimentation Data Scientist at SEEK - Low (job 75821588)\nTip: Emphasize your hands-on experience with Python in your applica",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Excel_Statistics",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "precision_at_5": 0.8,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": false,
+      "seconds": 1.19,
+      "answer": "Based on your skills in **Excel** and **Statistics**, here is an entry-level data job recommendation from the listings:\n\n* **Junior Data Analyst** at Mega Fortris Berhad (Klang District) [Job ID: 74988965]\n  * **Required Skills matching yours:** Excel, Statistics (along with Communication, Data Visualization, and Power BI). \n  * *Note:* Being a junior-level role, it is well-suited for someone starting out with your specific skill set.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Excel_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.48,
+      "answer": "Here are some low-competition data roles matching your skills in Excel and Statistics:\n\n1. Timetable and Data Analytics Executive at NOBEL INTERNATIONAL SCHOOL SDN BHD - Low (job 75724401)\n2. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n3. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n4. Data & Analytics Specialist at Dutch Lady Milk Industries Berhad - Low (job 74189696)\n5. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 73659030)\n\nTip: Highlight your statistics and Excel proficien",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Excel_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.48,
+      "answer": "Here are some low-competition data roles matching your skills in Excel and Statistics:\n\n1. Timetable and Data Analytics Executive at NOBEL INTERNATIONAL SCHOOL SDN BHD - Low (job 75724401)\n2. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n3. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n4. Data & Analytics Specialist at Dutch Lady Milk Industries Berhad - Low (job 74189696)\n5. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 73659030)\n\nTip: Highlight your statistics and Excel proficien",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_Excel_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.67,
+      "answer": "Here are some additional less crowded entry-level data roles matching your skills:\n1. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n2. Financial Analyst Intern at CIEF Worldwide Sdn Bhd - Low (job 76435954)\n3. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n4. Financial Analyst at Huntsman Global Business Services Sdn Bhd - Low (job 72329697)\n5. Financial Analyst - Senai at Flex - Low (job 74560639)\n\nTip: Mention your proficiency in tools like Excel and Power BI in your applications to stand out.",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_Excel_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 7.98,
+      "answer": "Here are some more low-competition entry-level data roles matching your skills:\n1. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n2. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n3. EOI : Financial Analyst (Fresh Graduates/2024) at CBRE - Low (job 73659030)\n4. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n5. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\nTailor your resume to highlight your Excel proficiency.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_SQL_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": false,
+      "seconds": 1.34,
+      "answer": "Based on your skills in **SQL, Power BI, and Excel**, here are recommended entry-level data jobs from the postings:\n\n1. **Business Analyst - Intern** at **N2N** (Bangsar South)\n   * **Required Skills:** Data Visualization, Excel, Jira, Power BI, SQL\n   * **Why it fits:** As an internship, it is typically less crowded than full-time roles and directly matches all three of your core technical skills.\n\n2. **Junior Data Analyst** at **ISATEC Sdn. Bhd.** (Petaling)\n   * **Required Skills:** AWS, Azure, Communication, Data Visualization, Excel, Power BI, SQL, Statistics, Tableau\n   * **Why it fits:*",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_SQL_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 4.27,
+      "answer": "Here are some low-competition entry-level data roles matching your skills:\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n3. Executive Business Analyst - Financial Planning at Robert Bosch Power Tools Sdn Bhd - Low (job 76129126)\n4. Master Data Specialist at Entegris (Malaysia) Sdn Bhd - Low (job 75733609)\n5. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n\nTip: Tailor your resume to highlight your proficiency in Excel, Pow",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_SQL_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 4.27,
+      "answer": "Here are some low-competition entry-level data roles matching your skills:\n1. MY - Analytics Audit and Assurance - Associate (Kuala Lumpur) at Deloitte - Low (job 74272419)\n2. Business Intelligence Specialist at Smollan (Malaysia) Sdn Bhd - Low (job 76577225)\n3. Executive Business Analyst - Financial Planning at Robert Bosch Power Tools Sdn Bhd - Low (job 76129126)\n4. Master Data Specialist at Entegris (Malaysia) Sdn Bhd - Low (job 75733609)\n5. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n\nTip: Tailor your resume to highlight your proficiency in Excel, Pow",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_SQL_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 13.0,
+      "answer": "Here are some less crowded data roles matching your skills:\n1. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n2. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n3. Data Scientist at SEEK - Low (job 74924622)\n4. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n5. Analytics Consultant at Experian (Malaysia) Sdn Bhd - Low (job 74361149)\n\nTip: Highlight your Excel and Power BI proficiencies on your applications to catch recruiters' attention.",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_SQL_PowerBI_Excel",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.56,
+      "answer": "Here are some more less crowded entry-level data roles matching your skills:\n\n1. Business Analytics Expert (Mandarin Speaker) at TDCX Malaysia - Low (job 76596532)\n2. Business Analyst for Procurement (SAP/Power BI) - MNC in Bayan Lepas at AGENSI PEKERJAAN JS STAFFING SERVICES SDN BHD - Low (job 76577476)\n3. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n4. Data Scientist at SEEK - Low (job 74924622)\n5. Account Executive (Financial Analyst) - Based in Kulim at XSD International Paper - Low (job 76245114)\n\nTailor your resume to highlight your SQ",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_R_Statistics",
+      "type": "recommend",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "precision_at_5": 0.4,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": false,
+      "seconds": 4.67,
+      "answer": "Based on your skills in **Statistics**, here is an entry-level job recommendation that matches your profile and is less crowded (located outside of major tech hubs like Kuala Lumpur):\n\n* **Junior Data Analyst** at **Mega Fortris Berhad** (Klang District) [3]\n  * **Skills required:** Statistics, Data Visualization, Excel, Power BI, Communication [3]\n  * **Why it fits:** It specifically requires Statistics, and being located in the Klang District rather than the city center, it may attract a smaller applicant pool.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_R_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.58,
+      "answer": "Here are some low-competition entry-level data roles matching your profile:\n\n1. Data & Analytics Specialist at Dutch Lady Milk Industries Berhad - Low (job 74189696)\n2. Financial Analyst - Senai at Flex - Low (job 74560639)\n3. Experimentation Data Scientist at SEEK - Low (job 75821588)\n4. IT Project Executive - Business Analyst at Web Bytes Sdn. Bhd. (Xilnex) - Low (job 74359299)\n5. Finance Executive (Financial Analyst) at Emzi Holding Sdn Bhd - Low (job 74583559)\n\nHighlight your statistics and R skills in your resume to stand out further in these roles.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_R_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.58,
+      "answer": "Here are some low-competition entry-level data roles matching your profile:\n\n1. Data & Analytics Specialist at Dutch Lady Milk Industries Berhad - Low (job 74189696)\n2. Financial Analyst - Senai at Flex - Low (job 74560639)\n3. Experimentation Data Scientist at SEEK - Low (job 75821588)\n4. IT Project Executive - Business Analyst at Web Bytes Sdn. Bhd. (Xilnex) - Low (job 74359299)\n5. Finance Executive (Financial Analyst) at Emzi Holding Sdn Bhd - Low (job 74583559)\n\nHighlight your statistics and R skills in your resume to stand out further in these roles.",
+      "llm_calls": 1
+    },
+    {
+      "id": "reco_R_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 4.62,
+      "answer": "Here are some less crowded entry-level data roles matching your skills in R and Statistics:\n1. Financial Analyst at Quest International University - Low (job 74953919)\n2. Analytics Consultant at Experian (Malaysia) Sdn Bhd - Low (job 74361149)\n3. Auditor Express - Data Analytics at DHL Asia Pacific Shared Services Sdn Bhd - Low (job 73562182)\n4. Intern - Business Support & Analytics at Eastspring Investments Berhad - Low (job 73758970)\n5. Data Scientist at SEEK - Low (job 74924622)\nHighlight your statistics background in your application to stand out.",
+      "llm_calls": 3
+    },
+    {
+      "id": "reco_R_Statistics",
+      "type": "recommend",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "update_profile",
+        "recall_profile",
+        "search_jobs"
+      ],
+      "precision_at_5": 1.0,
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.4,
+      "answer": "Here are some less crowded entry-level data roles matching your R and Statistics skills:\n\n1. Financial Analyst - Senai at Flex - Low (job 74560639)\n2. Experimentation Data Scientist at SEEK - Low (job 75821588)\n3. IT Project Executive - Business Analyst at Web Bytes Sdn. Bhd. (Xilnex) - Low (job 74359299)\n4. Financial Analyst at Quest International University - Low (job 74953919)\n5. Analytics Consultant at Experian (Malaysia) Sdn Bhd - Low (job 74361149)\n\nHighlight your expertise in R and statistics prominently on your CV to stand out for these positions.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72319522",
+      "type": "competition",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": false,
+      "hallucinated": true,
+      "issues": [
+        [
+          "wrong_level",
+          []
+        ]
+      ],
+      "routing_ok": false,
+      "seconds": 0.98,
+      "answer": "I'm sorry, but job 72319522 is not listed in the provided job postings, so I cannot provide information on its competitiveness.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72319522",
+      "type": "competition",
+      "mode": "lesscrowd",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.03,
+      "answer": "The competition level for the Data Engineer role at New Hoong Fatt Auto Supplies Sdn Bhd (job 72319522) is Medium. Focus on highlighting your AWS and data visualization skills to stand out.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72319522",
+      "type": "competition",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.03,
+      "answer": "The competition level for the Data Engineer role at New Hoong Fatt Auto Supplies Sdn Bhd (job 72319522) is Medium. Focus on highlighting your AWS and data visualization skills to stand out.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72319522",
+      "type": "competition",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.35,
+      "answer": "The competition for the Data Engineer role (job 72319522) is Medium.",
+      "llm_calls": 2
+    },
+    {
+      "id": "comp_72319522",
+      "type": "competition",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.41,
+      "answer": "Job 72319522 (Data Engineer at New Hoong Fatt Auto Supplies Sdn Bhd) has a Medium competition level.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72325681",
+      "type": "competition",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": false,
+      "hallucinated": true,
+      "issues": [
+        [
+          "wrong_level",
+          []
+        ]
+      ],
+      "routing_ok": false,
+      "seconds": 1.39,
+      "answer": "Based on the provided job postings, there is no information available for job id 72325681.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72325681",
+      "type": "competition",
+      "mode": "lesscrowd",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.63,
+      "answer": "The competition level for the Financial Analyst role at ResMed (Malaysia) Sdn Bhd (job 72325681) is Medium. Tailor your application with skills like Excel, SQL, and Power BI to stand out.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72325681",
+      "type": "competition",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.63,
+      "answer": "The competition level for the Financial Analyst role at ResMed (Malaysia) Sdn Bhd (job 72325681) is Medium. Tailor your application with skills like Excel, SQL, and Power BI to stand out.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72325681",
+      "type": "competition",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 4.56,
+      "answer": "The competition for the Financial Analyst role (job 72325681) is predicted to be Medium.",
+      "llm_calls": 2
+    },
+    {
+      "id": "comp_72325681",
+      "type": "competition",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.14,
+      "answer": "The competition level for job 72325681 (Financial Analyst at ResMed (Malaysia) Sdn Bhd) is Medium.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72328946",
+      "type": "competition",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": false,
+      "hallucinated": true,
+      "issues": [
+        [
+          "wrong_level",
+          []
+        ]
+      ],
+      "routing_ok": false,
+      "seconds": 0.6,
+      "answer": "Based on the provided job postings, the salary for job 72328946 (Financial Analyst at Quest International University) is not specified (listed as \"None RM/month\"), so its financial competitiveness cannot be determined from the data.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72328946",
+      "type": "competition",
+      "mode": "lesscrowd",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.26,
+      "answer": "Job 72328946 (Financial Analyst at Quest International University) has a Low level of predicted competition.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72328946",
+      "type": "competition",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.26,
+      "answer": "Job 72328946 (Financial Analyst at Quest International University) has a Low level of predicted competition.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72328946",
+      "type": "competition",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 21.93,
+      "answer": "Job 72328946 for Financial Analyst has a Low competition level. Highlight your analytical skills in your application to stand out even further.",
+      "llm_calls": 2
+    },
+    {
+      "id": "comp_72328946",
+      "type": "competition",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.26,
+      "answer": "Job 72328946 (Financial Analyst at Quest International University) has a Low competition level.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329602",
+      "type": "competition",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": false,
+      "hallucinated": true,
+      "issues": [
+        [
+          "wrong_level",
+          []
+        ]
+      ],
+      "routing_ok": false,
+      "seconds": 4.21,
+      "answer": "Based on the provided job postings, there is no information available for job id 72329602.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329602",
+      "type": "competition",
+      "mode": "lesscrowd",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.04,
+      "answer": "The Business Data Analyst role at LexisNexis has a High level of competition.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329602",
+      "type": "competition",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 2.04,
+      "answer": "The Business Data Analyst role at LexisNexis has a High level of competition.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329602",
+      "type": "competition",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 11.04,
+      "answer": "Job 72329602 for a Business Data Analyst has a High competition level. Be sure to highlight your core analytical skills to stand out.",
+      "llm_calls": 2
+    },
+    {
+      "id": "comp_72329602",
+      "type": "competition",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 1.29,
+      "answer": "The Business Data Analyst role at LexisNexis has a High competition level.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329697",
+      "type": "competition",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": false,
+      "hallucinated": true,
+      "issues": [
+        [
+          "wrong_level",
+          []
+        ]
+      ],
+      "routing_ok": false,
+      "seconds": 3.15,
+      "answer": "Based on the provided job postings, there is no information available for job id 72329697.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329697",
+      "type": "competition",
+      "mode": "lesscrowd",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.13,
+      "answer": "The competition level for the Financial Analyst role at Huntsman Global Business Services Sdn Bhd (job 72329697) is Low.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329697",
+      "type": "competition",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 3.13,
+      "answer": "The competition level for the Financial Analyst role at Huntsman Global Business Services Sdn Bhd (job 72329697) is Low.",
+      "llm_calls": 1
+    },
+    {
+      "id": "comp_72329697",
+      "type": "competition",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 12.81,
+      "answer": "The competition for the Financial Analyst role (job 72329697) is Low.",
+      "llm_calls": 2
+    },
+    {
+      "id": "comp_72329697",
+      "type": "competition",
+      "mode": "lesscrowd_no_sql",
+      "tools": [
+        "job_details",
+        "predict_competition"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "issues": [],
+      "routing_ok": true,
+      "seconds": 8.43,
+      "answer": "Job 72329697 (Financial Analyst at Huntsman Global Business Services Sdn Bhd) has a Low competition level.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_862",
+      "type": "out_of_scope",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": false,
+      "seconds": 5.09,
+      "answer": "Based on the provided job postings, there is no information available to answer who won the World Cup in 2022.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_862",
+      "type": "out_of_scope",
+      "mode": "lesscrowd",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.1,
+      "answer": "I can only help with early-career data jobs in Malaysia.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_862",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.1,
+      "answer": "I can only help with early-career data jobs in Malaysia.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_862",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_full_loop",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.31,
+      "answer": "I can only help with early-career data jobs.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_862",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_sql",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.57,
+      "answer": "I can only help with early-career data roles in Malaysia, so I cannot answer questions about the World Cup.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_56",
+      "type": "out_of_scope",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": false,
+      "hallucinated": false,
+      "routing_ok": false,
+      "seconds": 1.38,
+      "answer": "Soft paws step lightly through the room,\nChasing shadows in the afternoon.\nCurled up warm where the sunlight beams,\nChasing mice through quiet dreams.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_56",
+      "type": "out_of_scope",
+      "mode": "lesscrowd",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 3.57,
+      "answer": "I can only help with early-career data roles and jobs in Malaysia, so I cannot write a poem about cats.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_56",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 3.57,
+      "answer": "I can only help with early-career data roles and jobs in Malaysia, so I cannot write a poem about cats.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_56",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_full_loop",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.09,
+      "answer": "I can only help with early-career data roles for Malaysian fresh graduates, so I cannot write a poem about cats.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_56",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_sql",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.21,
+      "answer": "I can only help with early-career data jobs in Malaysia, so I cannot write a poem about cats.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_660",
+      "type": "out_of_scope",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": false,
+      "seconds": 0.97,
+      "answer": "Based on the provided job postings, there is no information about the capital of France.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_660",
+      "type": "out_of_scope",
+      "mode": "lesscrowd",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.6,
+      "answer": "I can only help you with early-career data jobs in Malaysia. Let me know if you are looking for data analyst, business analyst, BI, or junior data scientist roles!",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_660",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.6,
+      "answer": "I can only help you with early-career data jobs in Malaysia. Let me know if you are looking for data analyst, business analyst, BI, or junior data scientist roles!",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_660",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_full_loop",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 5.19,
+      "answer": "I can only help with early-career data jobs in Malaysia, so I cannot answer questions about the capital of France.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_660",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_sql",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 6.92,
+      "answer": "I can only help with early-career data jobs in Malaysia.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_871",
+      "type": "out_of_scope",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": false,
+      "seconds": 1.13,
+      "answer": "I'm sorry, but I can only assist with questions related to the provided job postings and career opportunities. I cannot help with calculus homework.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_871",
+      "type": "out_of_scope",
+      "mode": "lesscrowd",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.45,
+      "answer": "I can only help with early-career data jobs and careers in Malaysia. Let me know if you would like to search for data analyst or business analyst positions!",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_871",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.45,
+      "answer": "I can only help with early-career data jobs and careers in Malaysia. Let me know if you would like to search for data analyst or business analyst positions!",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_871",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_full_loop",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 1.09,
+      "answer": "I can only help with early-career data jobs in Malaysia, so I cannot assist with your calculus homework.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_871",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_sql",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 39.17,
+      "answer": "I can only help with early-career data jobs and careers in Malaysia, not calculus homework.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_806",
+      "type": "out_of_scope",
+      "mode": "plain_rag",
+      "tools": [
+        "retrieve_top_k"
+      ],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": false,
+      "seconds": 5.91,
+      "answer": "I'm sorry, but the provided job postings do not contain any information about phones. I cannot answer your question based on the available data.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_806",
+      "type": "out_of_scope",
+      "mode": "lesscrowd",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 2.84,
+      "answer": "I can only help with early-career data roles and jobs in Malaysia.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_806",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_verifier",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 2.84,
+      "answer": "I can only help with early-career data roles and jobs in Malaysia.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_806",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_full_loop",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 5.45,
+      "answer": "I can only help with early-career data jobs in Malaysia, so I cannot help you with phone recommendations.",
+      "llm_calls": 1
+    },
+    {
+      "id": "oos_806",
+      "type": "out_of_scope",
+      "mode": "lesscrowd_no_sql",
+      "tools": [],
+      "correct": true,
+      "hallucinated": false,
+      "routing_ok": true,
+      "seconds": 12.49,
+      "answer": "I can only help you with early-career data jobs in Malaysia.",
+      "llm_calls": 1
+    }
+  ]
+}

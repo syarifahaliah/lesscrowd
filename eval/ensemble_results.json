@@ -1,0 +1,74 @@
+[
+  {
+    "model": "B + distilbert (weighted avg, w_B=0.65)",
+    "kind": "ensemble",
+    "val_macro_f1": 0.7284,
+    "test_macro_f1": 0.7487,
+    "test_accuracy": 0.7695,
+    "note": "weight and threshold tuned on val",
+    "threshold": 0.49
+  },
+  {
+    "model": "Stacker over A_tfidf_lr+B_hgb+distilbert+deberta-v3",
+    "kind": "ensemble",
+    "val_macro_f1": 0.7286,
+    "test_macro_f1": 0.7477,
+    "test_accuracy": 0.7686,
+    "note": "LR stacker fitted on val (CV for threshold)",
+    "threshold": 0.56
+  },
+  {
+    "model": "Mean of B + distilbert+deberta-v3",
+    "kind": "ensemble",
+    "val_macro_f1": 0.7218,
+    "test_macro_f1": 0.7434,
+    "test_accuracy": 0.7712,
+    "note": "no weights; threshold tuned on val",
+    "threshold": 0.52
+  },
+  {
+    "model": "B + deberta-v3 (weighted avg, w_B=0.95)",
+    "kind": "ensemble",
+    "val_macro_f1": 0.7216,
+    "test_macro_f1": 0.7416,
+    "test_accuracy": 0.7609,
+    "note": "weight and threshold tuned on val",
+    "threshold": 0.48
+  },
+  {
+    "model": "B_hgb",
+    "kind": "single",
+    "val_macro_f1": 0.7184,
+    "test_macro_f1": 0.7413,
+    "test_accuracy": 0.7626,
+    "note": NaN,
+    "threshold": NaN
+  },
+  {
+    "model": "A_tfidf_lr",
+    "kind": "single",
+    "val_macro_f1": 0.7211,
+    "test_macro_f1": 0.7276,
+    "test_accuracy": 0.7531,
+    "note": NaN,
+    "threshold": NaN
+  },
+  {
+    "model": "distilbert",
+    "kind": "single",
+    "val_macro_f1": 0.7132,
+    "test_macro_f1": 0.7199,
+    "test_accuracy": 0.7424,
+    "note": NaN,
+    "threshold": NaN
+  },
+  {
+    "model": "deberta-v3",
+    "kind": "single",
+    "val_macro_f1": 0.6684,
+    "test_macro_f1": 0.6908,
+    "test_accuracy": 0.7087,
+    "note": NaN,
+    "threshold": NaN
+  }
+]

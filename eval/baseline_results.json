@@ -1,0 +1,188 @@
+[
+  {
+    "model": "A. TF-IDF + Logistic Regression (text)",
+    "binary_macro_f1": 0.7276,
+    "binary_accuracy": 0.7531,
+    "binary_confusion": [
+      [
+        1229,
+        346
+      ],
+      [
+        227,
+        519
+      ]
+    ],
+    "binary_report": {
+      "Less crowded": {
+        "precision": 0.8440934065934066,
+        "recall": 0.7803174603174603,
+        "f1-score": 0.8109534806994392,
+        "support": 1575.0
+      },
+      "Crowded": {
+        "precision": 0.6,
+        "recall": 0.6957104557640751,
+        "f1-score": 0.6443202979515829,
+        "support": 746.0
+      },
+      "accuracy": 0.7531236535975873,
+      "macro avg": {
+        "precision": 0.7220467032967033,
+        "recall": 0.7380139580407676,
+        "f1-score": 0.727636889325511,
+        "support": 2321.0
+      },
+      "weighted avg": {
+        "precision": 0.7656385675935439,
+        "recall": 0.7531236535975873,
+        "f1-score": 0.7573953788769916,
+        "support": 2321.0
+      }
+    },
+    "level3_macro_f1_all_test": 0.5009,
+    "level3_confusion_all_test": [
+      [
+        983,
+        413,
+        179
+      ],
+      [
+        383,
+        421,
+        199
+      ],
+      [
+        98,
+        309,
+        339
+      ]
+    ],
+    "n_binary_test": 2321,
+    "n_all_test": 3324
+  },
+  {
+    "model": "B. Text-SVD + attributes + history (HGB)",
+    "binary_macro_f1": 0.7413,
+    "binary_accuracy": 0.7626,
+    "binary_confusion": [
+      [
+        1218,
+        357
+      ],
+      [
+        194,
+        552
+      ]
+    ],
+    "binary_report": {
+      "Less crowded": {
+        "precision": 0.8626062322946175,
+        "recall": 0.7733333333333333,
+        "f1-score": 0.8155339805825242,
+        "support": 1575.0
+      },
+      "Crowded": {
+        "precision": 0.6072607260726073,
+        "recall": 0.739946380697051,
+        "f1-score": 0.6670694864048339,
+        "support": 746.0
+      },
+      "accuracy": 0.7626023265833692,
+      "macro avg": {
+        "precision": 0.7349334791836124,
+        "recall": 0.7566398570151922,
+        "f1-score": 0.7413017334936791,
+        "support": 2321.0
+      },
+      "weighted avg": {
+        "precision": 0.7805348201267505,
+        "recall": 0.7626023265833692,
+        "f1-score": 0.7678155348020171,
+        "support": 2321.0
+      }
+    },
+    "level3_macro_f1_all_test": 0.4973,
+    "level3_confusion_all_test": [
+      [
+        1022,
+        350,
+        203
+      ],
+      [
+        411,
+        334,
+        258
+      ],
+      [
+        109,
+        245,
+        392
+      ]
+    ],
+    "n_binary_test": 2321,
+    "n_all_test": 3324
+  },
+  {
+    "model": "C. Transfer model, shared features (for MY)",
+    "binary_macro_f1": 0.7267,
+    "binary_accuracy": 0.751,
+    "binary_confusion": [
+      [
+        1217,
+        358
+      ],
+      [
+        220,
+        526
+      ]
+    ],
+    "binary_report": {
+      "Less crowded": {
+        "precision": 0.8469032707028532,
+        "recall": 0.7726984126984127,
+        "f1-score": 0.8081009296148738,
+        "support": 1575.0
+      },
+      "Crowded": {
+        "precision": 0.5950226244343891,
+        "recall": 0.7050938337801609,
+        "f1-score": 0.645398773006135,
+        "support": 746.0
+      },
+      "accuracy": 0.7509694097371823,
+      "macro avg": {
+        "precision": 0.7209629475686212,
+        "recall": 0.7388961232392868,
+        "f1-score": 0.7267498513105044,
+        "support": 2321.0
+      },
+      "weighted avg": {
+        "precision": 0.7659455102046739,
+        "recall": 0.7509694097371823,
+        "f1-score": 0.7558063114200788,
+        "support": 2321.0
+      }
+    },
+    "level3_macro_f1_all_test": 0.4965,
+    "level3_confusion_all_test": [
+      [
+        968,
+        422,
+        185
+      ],
+      [
+        370,
+        424,
+        209
+      ],
+      [
+        99,
+        312,
+        335
+      ]
+    ],
+    "n_binary_test": 2321,
+    "n_all_test": 3324
+  }
+]

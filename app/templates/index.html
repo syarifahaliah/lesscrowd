@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LessCrowd · find data jobs with fewer applicants</title>
+  <link rel="icon" href="{{ url_for('static', filename='logo.svg') }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" aria-label="LessCrowd home">
+    <img src="{{ url_for('static', filename='logo.svg') }}" alt="" width="34" height="34">
+    <span class="wordmark">Less<span>Crowd</span></span>
+  </a>
+  <div class="topbar-right">
+    <div class="segmented" role="radiogroup" aria-label="Answer mode">
+      <button type="button" role="radio" aria-checked="true" data-mode="lesscrowd" class="on">LessCrowd</button>
+      <button type="button" role="radio" aria-checked="false" data-mode="plain_rag" title="A standard RAG chatbot with no tools and no verification, for comparison">Plain RAG</button>
+    </div>
+    <span id="status" class="status"><i class="pulse"></i><span>Connecting</span></span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="chat" aria-label="Chat">
+    <div id="messages" class="messages" aria-live="polite">
+      <div id="welcome" class="welcome">
+        <div class="crowd-hero" aria-hidden="true"></div>
+        <h1>Find the data jobs fewer people are applying to.</h1>
+        <p>Tell me your skills, and I'll match you with early-career data roles in Malaysia, ranked by how crowded they are likely to be. Every number I give is checked against the job data.</p>
+        <div class="starters">
+          <button type="button" class="starter" data-q="I know SQL, Excel and Power BI">
+            <b>Save my skills</b><span>"I know SQL, Excel and Power BI"</span></button>
+          <button type="button" class="starter" data-q="Recommend me some less crowded data analyst jobs">
+            <b>Recommend jobs</b><span>Less crowded roles that fit you</span></button>
+          <button type="button" class="starter" data-q="What percentage of data jobs mention Python?">
+            <b>Ask a statistic</b><span>"What % of data jobs mention Python?"</span></button>
+          <button type="button" class="starter" data-q="What are the top 5 skills in entry-level data jobs?">
+            <b>Top skills</b><span>What employers ask for most</span></button>
+        </div>
+      </div>
+    </div>
+
+    <form id="form" class="composer">
+      <textarea id="input" rows="1" placeholder="Ask about jobs, skills, salaries, or paste a job ad…" aria-label="Message"></textarea>
+      <button type="submit" id="send" aria-label="Send">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12l15-7-5 15-2.5-6.5L4 12z" fill="currentColor"/></svg>
+      </button>
+    </form>
+    <p class="fineprint" id="dataNote">Job data: LinkedIn postings, April 2024.</p>
+  </section>
+
+  <aside class="side">
+    <section class="panel profile-panel" aria-labelledby="profileTitle">
+      <div class="panel-head">
+        <h2 id="profileTitle">Your skills</h2>
+        <button type="button" id="clearProfile" class="text-btn">Clear</button>
+      </div>
+      <div id="skills" class="skills"></div>
+      <form id="addSkill" class="add-skill">
+        <input id="skillInput" list="skillList" placeholder="Add a skill, e.g. Tableau" aria-label="Add a skill">
+        <datalist id="skillList">
+          <option>SQL</option><option>Python</option><option>R</option><option>Excel</option><option>Power BI</option>
+          <option>Tableau</option><option>Looker</option><option>SAS</option><option>Spark</option><option>AWS</option>
+          <option>Azure</option><option>Statistics</option><option>Machine Learning</option><option>Data Visualization</option>
+        </datalist>
+        <button type="submit">Add</button>
+      </form>
+      <label class="switch"><input type="checkbox" id="remoteOnly"><span class="track"><span class="thumb"></span></span> Remote jobs only</label>
+      <p id="seen" class="muted small"></p>
+    </section>
+
+    <section class="panel jobs-panel" aria-labelledby="jobsTitle">
+      <div class="panel-head">
+        <h2 id="jobsTitle">Matched jobs</h2>
+        <span id="jobCount" class="count"></span>
+      </div>
+      <div class="filters" role="group" aria-label="Filter by competition">
+        <button type="button" class="filter on" data-level="all">All</button>
+        <button type="button" class="filter" data-level="Low">Low</button>
+        <button type="button" class="filter" data-level="Medium">Medium</button>
+        <button type="button" class="filter" data-level="High">High</button>
+      </div>
+      <div id="jobs" class="jobs">
+        <div class="empty">
+          <div class="crowd-mini" aria-hidden="true"></div>
+          <p>Ask for recommendations and your matched jobs will appear here.</p>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i class="meter-dot low"></i>Low: few applicants expected</span>
+        <span><i class="meter-dot medium"></i>Medium</span>
+        <span><i class="meter-dot high"></i>High: crowded</span>
+      </div>
+    </section>
+  </aside>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
