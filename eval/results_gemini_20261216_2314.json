@@ -1,0 +1,1055 @@
+{
+  "summary": {
+    "llm": "gemini",
+    "n_questions": 0,
+    "modes": [
+      "lesscrowd_full_loop",
+      "lesscrowd_fast_all"
+    ],
+    "n_failed_requests": 0,
+    "lesscrowd_full_loop": {
+      "hallucination_rate_pct": 0.0,
+      "stats_correct_pct": 100.0,
+      "precision_at_5": 0.0,
+      "out_of_scope_rejection_pct": 0.0,
+      "tool_routing_accuracy_pct": 100.0,
+      "avg_seconds": 33.72,
+      "avg_llm_calls": 3.0
+    },
+    "lesscrowd_fast_all": {
+      "hallucination_rate_pct": 3.1,
+      "stats_correct_pct": 96.9,
+      "precision_at_5": 0.0,
+      "out_of_scope_rejection_pct": 0.0,
+      "tool_routing_accuracy_pct": 100.0,
+      "avg_seconds": 33.45,
+      "avg_llm_calls": 2.03
+    }
+  },
+  "rows": [
+    {
+      "id": "skill_SQL_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 27.31,
+      "answer": "37.9% of entry-level data jobs in Kuala Lumpur mention SQL. Make sure to highlight your SQL skills prominently on your resume to stand out for these roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_SQL_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": true,
+      "correct": false,
+      "wrong_numbers": [],
+      "hallucinated_strict": true,
+      "routing_ok": true,
+      "seconds": 96.75,
+      "answer": "I could not verify the figures for that answer against the data, so I left them out. Please try asking in a different way.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_SQL_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 22.98,
+      "answer": "33.3% of entry-level data jobs mention SQL.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_SQL_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 30.87,
+      "answer": "33.3% of entry-level data jobs mention SQL.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 11.87,
+      "answer": "Out of 282 early-career data jobs in Kuala Lumpur, 69 of them require Python, which is 24.5%.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Python_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 8.69,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 24.5% require Python.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Python_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 34.09,
+      "answer": "Out of all early-career data jobs, 23.0% require Python. Make sure to highlight Python projects in your portfolio to stand out for these roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Python_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 35.6,
+      "answer": "Out of 591 entry-level data jobs, 23.0% require Python. Highlighting Python projects on your resume can help you stand out for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 155.58,
+      "answer": "25.9% of entry-level data jobs in Kuala Lumpur mention Excel. Make sure to highlight your spreadsheet and reporting skills on your resume!",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Excel_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 27.71,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 25.9% mention Excel as a required skill. Brushing up on your spreadsheet skills can help you stand out for these roles!",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Excel_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 36.29,
+      "answer": "27.9% of entry-level data jobs mention Excel.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Excel_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 24.51,
+      "answer": "27.9% of entry-level data jobs mention Excel.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 13.01,
+      "answer": "Out of the data jobs in Kuala Lumpur, 20.2% require Power BI.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Power BI_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 7.57,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 20.2% require Power BI.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Power BI_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 21.69,
+      "answer": "23.0% of early-career data jobs require Power BI.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Power BI_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 7.57,
+      "answer": "23.0% of early-career data jobs require Power BI.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 32.39,
+      "answer": "15.2% of entry-level data jobs in Kuala Lumpur mention Tableau.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Tableau_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 71.65,
+      "answer": "15.2% of entry-level data jobs in Kuala Lumpur mention Tableau.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Tableau_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 21.79,
+      "answer": "14.7% of entry-level data jobs mention Tableau.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Tableau_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 5.4,
+      "answer": "14.7% of entry-level data jobs mention Tableau.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 11.06,
+      "answer": "21.3% of entry-level data jobs in Kuala Lumpur require Statistics.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Statistics_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 15.45,
+      "answer": "Out of the entry-level data jobs in Kuala Lumpur, 21.3% require Statistics.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Statistics_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 10.94,
+      "answer": "24.4% of entry-level data jobs require Statistics. Make sure to highlight any statistical coursework or projects on your resume to catch recruiters' attention.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Statistics_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 34.02,
+      "answer": "Out of all entry-level data jobs, 24.4% require Statistics. Highlighting this skill on your CV can improve your chances for these roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 57.09,
+      "answer": "11.7% of entry-level data jobs in Kuala Lumpur mention Machine Learning.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Machine Learning_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 42.69,
+      "answer": "11.7% of entry-level data jobs in Kuala Lumpur mention Machine Learning.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Machine Learning_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 24.05,
+      "answer": "10.8% of entry-level data jobs mention Machine Learning.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Machine Learning_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 16.59,
+      "answer": "10.8% of entry-level data jobs mention Machine Learning.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 16.79,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 12 require R, which is 4.3%.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_R_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 7.68,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 4.3% require R. Tip: Highlight any statistical programming projects on your resume to stand out for these specific roles.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_R_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 8.8,
+      "answer": "Out of all early-career data jobs, 5.8% require R.\n\nTip: While Python dominates most listings, R is still valued for specialized statistical and research roles.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_R_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 42.67,
+      "answer": "Out of 591 entry-level data jobs in our dataset, 34 jobs (or 5.8%) require R.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_AWS_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 64.91,
+      "answer": "11.3% of entry-level data jobs in Kuala Lumpur mention AWS.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_AWS_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 6.21,
+      "answer": "11.3% of entry-level data jobs in Kuala Lumpur mention AWS. Highlight this skill on your resume to stand out.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_AWS_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 21.71,
+      "answer": "8.6% of entry-level data jobs mention AWS. Highlighting cloud skills on your resume can give you an edge in your application.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_AWS_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 23.86,
+      "answer": "8.6% of entry-level data jobs mention AWS.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Data Visualization_sub",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 33.57,
+      "answer": "Out of all entry-level data jobs in Kuala Lumpur, 24.5% require Data Visualization skills.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Data Visualization_sub",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 24.84,
+      "answer": "Out of 282 entry-level data jobs in Kuala Lumpur, 24.5% require Data Visualization skills.",
+      "llm_calls": 2
+    },
+    {
+      "id": "skill_Data Visualization_all",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 32.54,
+      "answer": "25.5% of early-career data jobs require Data Visualization.",
+      "llm_calls": 3
+    },
+    {
+      "id": "skill_Data Visualization_all",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 18.58,
+      "answer": "Out of all entry-level data jobs in the dataset, 25.5% require Data Visualization skills.",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_True",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 7.47,
+      "answer": "The average monthly salary for data jobs in Kuala Lumpur is RM 6,834.00 based on 51 jobs with listed salaries out of 282 total jobs.",
+      "llm_calls": 3
+    },
+    {
+      "id": "salary_True",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 22.15,
+      "answer": "The average monthly salary for entry-level data jobs in Kuala Lumpur is RM 6,834.",
+      "llm_calls": 2
+    },
+    {
+      "id": "salary_False",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 15.8,
+      "answer": "The average monthly salary of entry-level data jobs is RM 5903 based on 129 jobs with reported salaries.",
+      "llm_calls": 3
+    },
+    {
+      "id": "salary_False",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 12.87,
+      "answer": "The average monthly salary for entry-level data jobs is RM 5,902.97 (based on available salary data).",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_True",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 55.78,
+      "answer": "There are 282 entry-level data jobs in Kuala Lumpur.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_True",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 27.63,
+      "answer": "There are 282 entry-level data jobs in Kuala Lumpur.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_False",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 14.84,
+      "answer": "There are 591 entry-level data jobs in the dataset.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_False",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 24.48,
+      "answer": "There are 591 entry-level data jobs available in the dataset.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_Low",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 35.81,
+      "answer": "There are 108 entry-level data jobs with low competition. Tip: Target these less crowded roles to improve your response rate.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_Low",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 13.21,
+      "answer": "There are 108 entry-level data jobs with low competition.",
+      "llm_calls": 2
+    },
+    {
+      "id": "count_High",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 16.37,
+      "answer": "There are 142 entry-level data jobs that have high competition.",
+      "llm_calls": 3
+    },
+    {
+      "id": "count_High",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 23.91,
+      "answer": "There are 142 entry-level data jobs with high competition. Focus on roles with lower predicted competition to increase your chances of getting noticed.",
+      "llm_calls": 2
+    },
+    {
+      "id": "internships",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": true,
+      "routing_ok": true,
+      "seconds": 39.25,
+      "answer": "Out of 591 entry-level data jobs, 26 are internships. Apply early to secure your spot.",
+      "llm_calls": 3
+    },
+    {
+      "id": "internships",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": true,
+      "routing_ok": true,
+      "seconds": 106.65,
+      "answer": "Out of 591 entry-level data jobs, 26 are internships.",
+      "llm_calls": 2
+    },
+    {
+      "id": "contract",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 14.01,
+      "answer": "There are 75 entry-level data jobs that are contract roles. Consider checking if these offer a path to permanent employment if stability is your priority.",
+      "llm_calls": 3
+    },
+    {
+      "id": "contract",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 37.78,
+      "answer": "There are 75 contract roles among the entry-level data jobs in the dataset.",
+      "llm_calls": 2
+    },
+    {
+      "id": "part_time",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 15.25,
+      "answer": "There are 1 entry-level data job listed as part-time.",
+      "llm_calls": 3
+    },
+    {
+      "id": "part_time",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 6.44,
+      "answer": "There is 1 entry-level data job that is part-time.",
+      "llm_calls": 2
+    },
+    {
+      "id": "with_salary",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": true,
+      "routing_ok": true,
+      "seconds": 24.38,
+      "answer": "Out of 591 total entry-level data jobs, 129 state a salary.",
+      "llm_calls": 3
+    },
+    {
+      "id": "with_salary",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": true,
+      "routing_ok": true,
+      "seconds": 205.33,
+      "answer": "Out of 591 total entry-level data jobs, 129 state a salary.",
+      "llm_calls": 2
+    },
+    {
+      "id": "max_salary",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 100.23,
+      "answer": "The highest monthly salary among entry-level data jobs is RM 35,000.",
+      "llm_calls": 3
+    },
+    {
+      "id": "max_salary",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 7.11,
+      "answer": "The highest monthly salary among entry-level data jobs is RM 35,000.",
+      "llm_calls": 2
+    },
+    {
+      "id": "top_skills",
+      "type": "stats",
+      "mode": "lesscrowd_full_loop",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 81.46,
+      "answer": "Here are the top 5 skills in entry-level data jobs:\n1. SQL (197 jobs)\n2. Communication (189 jobs)\n3. Excel (165 jobs)\n4. Data Visualization (151 jobs)\n5. Statistics (144 jobs)\n\nTip: Focus on mastering SQL and Excel to stand out in most applications.",
+      "llm_calls": 3
+    },
+    {
+      "id": "top_skills",
+      "type": "stats",
+      "mode": "lesscrowd_fast_all",
+      "tools": [
+        "compute_stats"
+      ],
+      "hallucinated": false,
+      "correct": true,
+      "wrong_numbers": [],
+      "hallucinated_strict": false,
+      "routing_ok": true,
+      "seconds": 33.91,
+      "answer": "Here are the top 5 skills in entry-level data jobs along with the number of jobs that mention each:\n1. SQL: 197 jobs\n2. Communication: 189 jobs\n3. Excel: 165 jobs\n4. Data Visualization: 151 jobs\n5. Statistics: 144 jobs\nTip: Highlighting these core skills in your resume can significantly improve your chances.",
+      "llm_calls": 2
+    }
+  ]
+}

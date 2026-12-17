@@ -35,7 +35,7 @@ to the most crowded postings. LessCrowd:
 | Hallucination, LessCrowd after error analysis and fix | **2.3%** (fast path, used in the app), **0%** (full agent loop) |
 | Statistics questions correct, before → after the fix | 71.0% → 96.8% (McNemar p = 0.021) |
 
-Full tables: `eval/RESULTS.md`. Charts: `eval/figures/` (matplotlib, made by `scripts/make_results.py`).
+Full tables: `eval/RESULTS.md` (evaluation v2, before the SQL fix). Re-run after the fix: `eval/results_gemini_20261216_2314.json`. Charts: `eval/figures/` (matplotlib, made by `scripts/make_results.py`).
 
 ![Single models vs ensembles](eval/figures/ensembles.png)
 ![Hallucination rate](eval/figures/hallucination.png)
