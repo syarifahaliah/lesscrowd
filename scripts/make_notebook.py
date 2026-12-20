@@ -12,13 +12,15 @@ md(r"""
 
 **Runtime → Change runtime type → T4 GPU** (or better).
 
-This notebook compares three encoder models on the same data, as the lecturer asked for state-of-the-art exploration:
+This notebook fine-tunes and compares encoder models on the same data, as the lecturer asked for state-of-the-art exploration:
 
 | Model | Why it is included |
 |---|---|
 | `distilbert-base-uncased` | the model in the original proposal (fast, 6 layers) |
 | `microsoft/deberta-v3-base` | strongest classic encoder for classification in controlled comparisons |
-| `answerdotai/ModernBERT-base` | newest-generation encoder (RoPE, long context 8k, fast); we use 1,024 tokens so it reads more of the description |
+| `answerdotai/ModernBERT-base` | optional: newest-generation encoder (RoPE, long context 8k); planned but **not trained in our final run** |
+
+**Final run:** we trained DistilBERT and DeBERTa-v3 only, because Colab GPU time was limited. These are the two models reported in the project report. ModernBERT is left in `MODELS` as an option and can be added to `RUN` if more GPU time is available.
 
 Each model reads the **serialised posting**: title, experience, work type, application type, remote flag, company size,
 industry, location and salary as text, followed by the description. Views and applies are never part of the input.
@@ -48,7 +50,7 @@ MODELS = {
     'deberta-v3': dict(name='microsoft/deberta-v3-base',    max_len=512,  lr=2e-5, bs=16, epochs=4),
     'modernbert': dict(name='answerdotai/ModernBERT-base',  max_len=1024, lr=3e-5, bs=8,  epochs=4),
 }
-RUN = ['distilbert', 'deberta-v3', 'modernbert']   # remove entries to save time
+RUN = ['distilbert', 'deberta-v3']   # final run; add 'modernbert' if more GPU time is available
 SEED = 42
 LOW_BELOW, HIGH_ABOVE = 0.35, 0.65                  # default badge thresholds (re-tuned on val below)
 
@@ -230,8 +232,8 @@ json.dump({'type': 'transformer', 'backbone': TRANSFER_BACKBONE, 'backbone_dir':
 md(r"""
 ### Notes for the report
 * Report **both** numbers: binary macro-F1 on clear cases (the target used for training) and the 3-level macro-F1 on all test postings.
-* The comparison table (`all_models`) is the evidence for the SOTA exploration: DistilBERT vs DeBERTa-v3 vs ModernBERT, each alone and fused.
-* If GPU time is short, run `deberta-v3` and `modernbert` only and keep DistilBERT numbers from a previous run.
+* The comparison table (`all_models`) is the evidence for the SOTA exploration: DistilBERT vs DeBERTa-v3, each alone and fused with the boosted-tree model.
+* ModernBERT was not trained in the final run (limited GPU time), so it is not in the report.
 """)
 
 nb = {"cells": cells, "metadata": {"accelerator": "GPU", "colab": {"provenance": []},
