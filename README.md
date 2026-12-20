@@ -76,6 +76,8 @@ Main files:
 
 ## How to run (Mac or Linux, Python 3.10+)
 
+We ran the project with Python 3.12 and scikit-learn 1.10. A saved model can only be loaded with the scikit-learn version it was trained with, so train the models on the same machine that runs the app.
+
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
